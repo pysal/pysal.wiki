@@ -15,7 +15,7 @@ PySAL
 * **Time Zone:** UTC +5:30 IST
 * **GSoC Blog RSS feed:** to-be-updated
 
-**About:** Hello, I am third year undergraduate student at BITS Pilani KK Birla Goa Campus double majoring in Mathematics and Electronics Engineering. I have been working with python for over 2.5 years now and I am comfortable with git. I [participated in GSoC 2015](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/mridulseth/5668600916475904) and successfully completed the project as a student with [NetworkX, Python Software Foundation](https://github.com/networkx/networkx). 
+**About:** Hello, I am third year undergraduate student at BITS Pilani KK Birla Goa Campus double majoring in Mathematics and Electronics Engineering. I have been using python for over 2.5 years now and I am comfortable with git. I [participated in GSoC 2015](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/mridulseth/5668600916475904) and successfully completed the project as a student with [NetworkX, Python Software Foundation](https://github.com/networkx/networkx). 
 
 ## code sample
 Link to a patch/code sample, preferably one you have submitted to your sub-org (*)
@@ -43,9 +43,9 @@ PySAL: Extending Point Pattern Analysis (PPA) Module
 
 ##### Proposal Abstract:
 
-The goal of this project is to create a comprehensive Point Pattern Analysis (PPA) module with robust tests. The initial work has been started in [this branch](https://github.com/sjsrey/pysal/tree/points_contrib/pysal/contrib/points). The project will also include creating example jupyter notebooks and documentation. [spatstat](https://github.com/spatstat/spatstat) will serve as a good reference to start with.
+The goal of this project is to create a comprehensive Point Pattern Analysis (PPA) module with a clean API and robust tests. The initial work has been started in [this branch](https://github.com/sjsrey/pysal/tree/points_contrib/pysal/contrib/points). The project will also include creating example jupyter notebooks and documentation. [spatstat](https://github.com/spatstat/spatstat) will serve as a good reference to start with.
 
-Specific activities/goals as mentioned on the (ideas age)[https://github.com/pysal/pysal/wiki/Google-Summer-of-Code-2016]:
+Specific activities/goals of this project as mentioned on the [ideas age](https://github.com/pysal/pysal/wiki/Google-Summer-of-Code-2016):
 
 * additional tests/additional test coverage
 * optimization of envelopes and simulation based inference
@@ -55,7 +55,20 @@ Specific activities/goals as mentioned on the (ideas age)[https://github.com/pys
 
   
 ##### Proposal Detailed Description/Timeline (*):
-More details up soon
+
+###### Week 1 (23rd May - 29th May)
+###### Week 2 (30th May - 5th June)
+###### Week 3 (6th June - 12th June)
+###### Week 4 (13th June - 19th June)
+###### Week 5 (20th June - 26th June)
+###### Week 6 (27th June - 3rd July)
+###### Week 7 (4th July - 10th July)
+###### Week 8 (11th July - 17th July)
+###### Week 9 (18th July - 24th July)
+###### Week 10 (25th July - 31st July)
+###### Week 11 (1st August - 7th August)
+###### Week 12 (8th August - 14th August)
+###### Week 13 (15th August - 23rd August) [Final Week]
 
 ## other commitments
 
