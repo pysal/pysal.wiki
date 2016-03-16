@@ -56,9 +56,24 @@ Specific activities/goals of this project as mentioned on the [ideas age](https:
   
 ##### Proposal Detailed Description/Timeline (*):
 
+The initial weeks of this project will focus on creating robust tests for already implemented functions and classes. Extending the PointPattern Class(Should match the functionality of http://www.inside-r.org/packages/cran/spatstat/docs/ppp.object) and updating the jupyter example notebooks will take place in the initial weeks 
+
 ###### Week 1 (23rd May - 29th May)
+
+* Work on implementing a thorough testing routine
+* Review and extend the base API of PointPattern class
+* Updating the documentation and examples 
+
 ###### Week 2 (30th May - 5th June)
+
+* Work on implementing a thorough testing routine
+* Review and extend the base API of PointPattern class
+* Updating the documentation and examples 
+
 ###### Week 3 (6th June - 12th June)
+
+* Review and extend the base API of PointPattern class
+
 ###### Week 4 (13th June - 19th June)
 ###### Week 5 (20th June - 26th June)
 ###### Week 6 (27th June - 3rd July)
