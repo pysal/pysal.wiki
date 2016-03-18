@@ -13,7 +13,7 @@ PySAL
 * **GitHub:** [MridulS](https://github.com/MridulS)
 * **Email:** seth.mridul@gmail.com
 * **Time Zone:** UTC +5:30 IST
-* **GSoC Blog RSS feed:** to-be-updated
+* **GSoC Blog RSS feed:** https://summercode2016.wordpress.com/
 
 **About:** Hello, I am third year undergraduate student at BITS Pilani KK Birla Goa Campus double majoring in Mathematics and Electronics Engineering. I have been using python for over 2.5 years now and I am comfortable with git. I [participated in GSoC 2015](http://www.google-melange.com/gsoc/project/details/google/gsoc2015/mridulseth/5668600916475904) and successfully completed the project as a student with [NetworkX, Python Software Foundation](https://github.com/networkx/networkx). 
 
@@ -32,6 +32,7 @@ Link to a patch/code sample, preferably one you have submitted to your sub-org (
 ](https://github.com/sjsrey/pysal/pull/29)
 * [Add centrography methods to the namespace #27
 ](https://github.com/sjsrey/pysal/pull/27)
+* [Add flip coordinates to point pattern #35](https://github.com/sjsrey/pysal/pull/35)
 
 
 More to come :)
@@ -58,32 +59,56 @@ Specific activities/goals of this project as mentioned on the [ideas age](https:
 
 The initial weeks of this project will focus on creating robust tests for already implemented functions and classes. Extending the PointPattern Class(Should match the functionality of http://www.inside-r.org/packages/cran/spatstat/docs/ppp.object) and updating the jupyter example notebooks will take place in the initial weeks 
 
-###### Week 1 (23rd May - 29th May)
+##### Week 1 (23rd May - 29th May) - Week 2 (30th May - 5th June)
 
 * Work on implementing a thorough testing routine
 * Review and extend the base API of PointPattern class
-* Updating the documentation and examples 
+* Updating the documentation and examples
+* Juypter notebooks
 
-###### Week 2 (30th May - 5th June)
+The next couple of weeks will focus on extending the Window class and implementing Pixel_Image class, these can also be used to represent point pattern data.
+##### Week 3 (6th June - 12th June) - Week 4 (13th June - 19th June)
 
 * Work on implementing a thorough testing routine
-* Review and extend the base API of PointPattern class
-* Updating the documentation and examples 
+* Review PointPattern class
+* Work on extending base API of Window.
+* Updating the documentation and examples
+* Jupyter notebooks
 
-###### Week 3 (6th June - 12th June)
+##### Week 5 (20th June - 26th June) - Week 6 (27th June - 3rd July)
 
-* Review and extend the base API of PointPattern class
+* Work on implementing a thorough testing routine
+* Review PointPattern class and Window Class
+* Work on implementing base API of Pixel_Image.
+* Updating the documentation and examples
+* Jupyter notebooks
 
-###### Week 4 (13th June - 19th June)
-###### Week 5 (20th June - 26th June)
-###### Week 6 (27th June - 3rd July)
-###### Week 7 (4th July - 10th July)
-###### Week 8 (11th July - 17th July)
-###### Week 9 (18th July - 24th July)
-###### Week 10 (25th July - 31st July)
-###### Week 11 (1st August - 7th August)
-###### Week 12 (8th August - 14th August)
-###### Week 13 (15th August - 23rd August) [Final Week]
+After implementing the base classes, we'll work on various statistics of point pattern (with marks). Currently G, F, J, K and L functions are available for point patterns. The next part of project will look into optimising these functions and respective envelope simulations and working on multimark G, K, J functions.
+
+##### Week 7 (4th July - 10th July) - Week 9 (18th July - 24th July)
+
+* Review Pixel_Image.
+* Optimising implemented functions
+* Adding support for multimark functions (bivariate, dot)
+* Updating the documentation and examples
+* Jupyter notebooks
+
+Currently we have PoissonPointProcess and PoissonClusterPointProcess simulations. Extend the planar point simulation to include various processes like Matérn Model I/II inhibition, Simple Sequential Inhibition, Thomas, Matérn Cluster, etc.
+
+##### Week 10 (25th July - 31st July) - Week 11 (1st August - 7th August)
+
+* Implementing new point process simulations.
+* Updating the documentation and examples
+* Jupyter notebooks
+
+
+##### Week 12 (8th August - 14th August) - Week 13 (15th August - 23rd August) [Final Week]
+
+* Review the work done over the summer
+* Bug fixes
+* Code clean up.
+* Updating the documentation and examples
+* Jupyter notebooks
 
 ## other commitments
 
