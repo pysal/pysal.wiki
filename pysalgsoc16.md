@@ -11,7 +11,7 @@ Lead Mentor: [Carson Farmer](http://github.com/carsonfarmer )
 Mentor: [Dani Arribas-Bel](https://github.com/darribas)  
 Mentor: [Philip Stephens](https://github.com/pastephens)  
 
-Weekly Meetings: Wednesdays 17 UTC
+Weekly Meetings: Wednesdays 1700 UTC
 
 ### Project: [A Core Data Model for PySAL](https://summerofcode.withgoogle.com/dashboard/project/6298483845758976/overview/)
 
@@ -23,6 +23,6 @@ Lead Mentor: [Serge Rey](http://github.com/sjsrey )
 Mentor: [Jason Laura](https://github.com/jlaura)  
 Mentor: [Philip Stephens](https://github.com/pastephens)
 
-Weekly Meetings: Mondays 17 UTC
+Weekly Meetings: Mondays 1700 UTC
 
 
