@@ -7,9 +7,9 @@ Student: [Taylor Oshan](https://github.com/TaylorOshan)
 
 [Public Repository](https://github.com/TaylorOshan/pysal/tree/spint)
 
-Lead Mentor: [Carson Farmer](http://github.com/carsonfarmer ) 
-Mentor: [Dani Arribas-Bel](https://github.com/darribas)
-Mentor: [Philip Stephens](https://github.com/pastephens)
+Lead Mentor: [Carson Farmer](http://github.com/carsonfarmer )  
+Mentor: [Dani Arribas-Bel](https://github.com/darribas)  
+Mentor: [Philip Stephens](https://github.com/pastephens)  
 
 Weekly Meetings: Wednesdays 17 UTC
 
@@ -19,8 +19,8 @@ Student: [Levi Wolf](https://github.com/ljwolf)
 
 [Public Repository](https://github.com/ljwolf/pysal-dm)
 
-Lead Mentor: [Serge Rey](http://github.com/sjsrey ) 
-Mentor: [Jason Laura](https://github.com/jlaura)
+Lead Mentor: [Serge Rey](http://github.com/sjsrey )   
+Mentor: [Jason Laura](https://github.com/jlaura)  
 Mentor: [Philip Stephens](https://github.com/pastephens)
 
 Weekly Meetings: Mondays 17 UTC
