@@ -5,7 +5,7 @@ This document will guide the development effort for the PySAL visualization laye
 * Teaching
 * (Publication-ready) static plots
 
-## Participating
+
 
 ## Design and Components
 
