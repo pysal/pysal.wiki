@@ -54,5 +54,5 @@ Our plan is to proceed in three stages.
 
 ## Issues/PRs/Branches
 
-- [Prototyping Plots for Spatial Analytic Objects](#497)
+- [Prototyping Plots for Spatial Analytic Objects](https://github.com/pysal/pysal/pull/797)
 
