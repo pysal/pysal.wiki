@@ -51,3 +51,8 @@ Our plan is to proceed in three stages.
  1. Prototype examples of a select view views using matplotlib
  2. Refine our design of these views based on prototype experience
  3. Design an API that could support use of PySAL with other visualization toolkits (i.e., D3, Bokeh, follium, future ipython Notebook interactivity).
+
+## Issues/PRs/Branches
+
+- [Prototyping Plots for Spatial Analytic Objects](#497)
+
