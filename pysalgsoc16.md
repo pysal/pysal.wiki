@@ -16,8 +16,11 @@ Weekly Meetings: Wednesdays 1700 UTC
 ### Project: [A Core Data Model for PySAL](https://summerofcode.withgoogle.com/dashboard/project/6298483845758976/overview/)
 
 Student: [Levi Wolf](https://github.com/ljwolf)
+
 [Tracked Issues](https://github.com/pysal/pysal/issues?utf8=%E2%9C%93&q=is%3Aissue++label%3Aljwolf_GSOC+)
+
 [Pull Requests](https://github.com/pysal/pysal/pulls?utf8=%E2%9C%93&q=is%3Apr+label%3Aljwolf_GSOC+)
+
 [Current working feature branch: pdio](https://github.com/ljwolf/pysal/tree/pdio)
 
 
