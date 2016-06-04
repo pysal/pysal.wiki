@@ -3,9 +3,9 @@
 
 - Generalized linear model (GLM) base class for modeling count data (Poisson model). (Week 1 & 2; ~ May 23rd - June 3rd) 
     - <del>Coefficient estimation via iteratively re-weighted least squared routine</del> [Feature Branch](https://github.com/TaylorOshan/pysal/tree/glm_spint/pysal/contrib/spint)
-    - <del>Coefficient estimation via maximum likelihood and gradient optimization (using scipy and/or [autograd](https://github.com/HIPS/autograd))</del> **explored and pushed back to final week of optimization**
-    - <del>Include support for sparse matrix data structure</del>
-    - Poisson GLM diagnostics such as AIC, BIC, deviance, log-likelihood, null deviance, deviance residuals, working residuals, etc.
+    - <del>Coefficient estimation via maximum likelihood and gradient optimization (using scipy and/or [autograd](https://github.com/HIPS/autograd))</del> **explored and pushed back to final week of optimization** [Example](https://gist.github.com/TaylorOshan/13c3b4a1d9489e03ea70ee52ecb0b61d)
+    - <del>Include support for sparse matrix data structure</del> [Feature Branch](https://github.com/TaylorOshan/pysal/tree/sparse_glm_spint/pysal/contrib/spint) [Example]
+(https://gist.github.com/TaylorOshan/42d90dbf219b50f3b0d54e06ba4e8b5b)    - Poisson GLM diagnostics such as AIC, BIC, deviance, log-likelihood, null deviance, deviance residuals, working residuals, etc.
     - Unit tests/documentation
 
 - Zero flows, zero-inflation, overdispersion, and heteroskedasticity. (Week 3 & 4; ~ June 6th - June 17th) 
