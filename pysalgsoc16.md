@@ -6,7 +6,9 @@
 Student: [Taylor Oshan](https://github.com/TaylorOshan)
 
 [Public Repository](https://github.com/TaylorOshan/pysal/tree/glm_spint)
+
 [Progress Status](https://github.com/pysal/pysal/wiki/SpInt-Development)
+
 [Blog](http://tayloroshan.github.io/)
 
 Lead Mentor: [Carson Farmer](http://github.com/carsonfarmer )  
