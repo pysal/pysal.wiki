@@ -5,7 +5,7 @@
 
 Student: [Taylor Oshan](https://github.com/TaylorOshan)
 
-[Public Repository](https://github.com/TaylorOshan/pysal/tree/glm_spint/pysal/contrib/spint)
+[Current working feature branch: glm_spint](https://github.com/TaylorOshan/pysal/tree/glm_spint/pysal/contrib/spint)
 
 [Progress Status](https://github.com/pysal/pysal/wiki/SpInt-Development)
 
