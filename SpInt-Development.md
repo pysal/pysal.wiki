@@ -50,7 +50,7 @@
 
 For general development issues.
 
-# Poisson SAR (lag) model
+# SAR (lag) models
 
 For discussion and notes pertaining to the Poisson SAR model and its theory, estimation, and implementation.
 
