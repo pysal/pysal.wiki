@@ -2,7 +2,7 @@
 ### Proposal Description/Timeline
 
 - Generalized linear model (GLM) base class for modeling count data (Poisson model). (Week 1 & 2; ~ May 23rd - June 3rd) 
-    - <del>Coefficient estimation via iteratively re-weighted least squared routine</del> 
+    - <del>Coefficient estimation via iteratively re-weighted least squared routine</del> [Feature Branch](https://github.com/TaylorOshan/pysal/tree/glm_spint/pysal/contrib/spint)
     - <del>Coefficient estimation via maximum likelihood and gradient optimization (using scipy and/or [autograd](https://github.com/HIPS/autograd))</del> **explored and pushed back to final week of optimization**
     - <del>Include support for sparse matrix data structure</del>
     - Poisson GLM diagnostics such as AIC, BIC, deviance, log-likelihood, null deviance, deviance residuals, working residuals, etc.
