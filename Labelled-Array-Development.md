@@ -10,7 +10,7 @@ Clarifying a Core Data Model for PySAL](https://gist.github.com/ljwolf/9730be2bf
     - [ ] NOGR pure python/cython GIS
 - [ ] work in mainline PySAL
     - [ ] make unlabelled array api consistent (shaping, typing)
-    - [ ] dataframe- [ ]capable functions/methods in:
+    - [ ] dataframe-capable functions/methods in:
          - [x] weights: `from_dataframe`, `from_iterable` for polymorphic constructors
          - [ ] spreg: `from_formula`
          - [ ] ESDA: `classify_series`, exploratory statistics `__init__` functions take series/frames
