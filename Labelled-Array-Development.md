@@ -5,8 +5,7 @@ Clarifying a Core Data Model for PySAL](https://gist.github.com/ljwolf/9730be2bf
     - [x] read/write operations that target Pandas Dataframes
 - [ ] geocomp: tabular GIS for PySAL
     - [x] conversion interface between pdio's df+geo and geopandas
-    - [ ] resolve longstanding issue #474
-    - [ ] extensions of shapely_ext to tabular GIS operations (dissolve, spatial join, etc), targeting feature completeness of GIS operations in geopandas
+    - [ ] extensions of shapely_ext to tabular GIS operations
     - [ ] Wrap/replicate spatial table operations from geopandas (sjoin)
     - [ ] NOGR pure python/cython GIS
 - [ ] work in mainline PySAL
