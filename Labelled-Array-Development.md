@@ -1,7 +1,7 @@
 This is a checklist of things completed, in progress, or to be finished for @ljwolf's GSOC Project, taken from [RFC: 
 Clarifying a Core Data Model for PySAL](https://gist.github.com/ljwolf/9730be2bfa14327a262d21e78d55d5f5#file-a-model-proposal-ipynb)
 
-- [ ] `pdio`: Pandas tools for PySAL, the engine of the labelled array API
+- [x] `pdio`: Pandas tools for PySAL, the engine of the labelled array API
     - [x] read/write operations that target Pandas Dataframes
 - [ ] `geocomp`: tabular GIS for PySAL
     - [x] conversion interface between pdio's df+geo and geopandas
