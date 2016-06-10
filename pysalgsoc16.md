@@ -27,6 +27,9 @@ Student: [Levi Wolf](https://github.com/ljwolf)
 
 [Current working feature branch: pdio](https://github.com/ljwolf/pysal/tree/pdio)
 
+[Progress](https://github.com/pysal/pysal/wiki/Labelled-Array-Development)
+
+[Blog](http://ljwolf.org)
 
 Lead Mentor: [Serge Rey](http://github.com/sjsrey )   
 Mentor: [Jason Laura](https://github.com/jlaura)  
