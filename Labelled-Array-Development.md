@@ -11,10 +11,9 @@ Clarifying a Core Data Model for PySAL](https://gist.github.com/ljwolf/9730be2bf
 - [ ] work in mainline PySAL
     - [ ] make unlabelled array api consistent (shaping, typing)
     - [ ] dataframe-capable functions/methods in:
-         - [x] weights: `from_dataframe`, `from_iterable` for polymorphic constructors
-         - [ ] spreg: `from_formula`
-         - [ ] ESDA: `classify_series`, exploratory statistics `__init__` functions take series/frames
-         - [ ] core: `to_dataframe` as a file handle method
-    - [ ] cg: serialization changes to `__str__` and `__reduce__`
-    - [ ] missing data masking
+         - [x] `weights`: `from_dataframe`, `from_iterable` for polymorphic constructors
+         - [ ] `spreg`: `from_formula`
+         - [ ] `ESDA`: `classify_series`, exploratory statistics `__init__` functions take series/frames
+         - [ ] `core`: `to_dataframe` as a file handle method
+    - [ ] `cg`: serialization changes to `__str__` and `__reduce__`
     - [ ] close [flagged tickets](https://github.com/pysal/pysal/issues?q=is%3Aissue+is%3Aopen+label%3Aljwolf_GSOC)
