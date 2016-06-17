@@ -19,17 +19,17 @@ Clarifying a Core Data Model for PySAL](https://gist.github.com/ljwolf/9730be2bf
     - [ ] close [flagged tickets](https://github.com/pysal/pysal/issues?q=is%3Aissue+is%3Aopen+label%3Aljwolf_GSOC)
 
 Before merging current feature branch (Due before midterm deadline):
-- [ ] Remove unused decorators from `pysal.common`. 
-- [ ] Add a `prefer_shapely` or `prefer_attributes` function to rebuild `ops.atomic` dispatch on the fly
-- [ ] Verify that `ops.tabular.join` has the right docstring & UX
-- [ ] See if spmin/spmax/sptrace can be removed from sputils:
-    -  *answer pending*
-- [ ] Return/Readd `__author__` to:
-    - [ ] `Contigutiy.py`
-    - [ ] `Distance.py`
-    - [ ] `weights.py`
-    - [ ] `_contW_lists.py`
-- `HAC` estimators must have specifically **kernel** weights, not just any *W*. 
-- Pagination on `__all__` in `pysal.weights.user`.
-- `idVariable` must return to `rook_from_shapefile`
-- Superfluous space on l550 of `pysal.weights.user`
+- [x] Remove unused decorators from `pysal.common`. 
+- [x] Add a `prefer_shapely` or `prefer_attributes` function to rebuild `ops.atomic` dispatch on the fly
+- [x] Verify that `ops.tabular.join` has the right docstring & UX
+- [x] See if spmin/spmax/sptrace can be removed from sputils:
+    -  Not worth it. just because they've been made redundant by `.min()` working on sparse matrix doesn't mean we should make such a basic operation slower for the people who might import from sputils/utils. Though, adding a deprecation warning might be reasonable. 
+- [x] Return/Readd `__author__` to:
+    - [x] `Contigutiy.py`
+    - [x] `Distance.py`
+    - [x] `weights.py`
+    - [x] `_contW_lists.py`
+- [x] `HAC` estimators must have specifically **kernel** weights, not just any *W*. 
+- [x] Pagination on `__all__` in `pysal.weights.user`.
+- [x] `idVariable` must return to `rook_from_shapefile`
+- [x] Superfluous space on l550 of `pysal.weights.user`
