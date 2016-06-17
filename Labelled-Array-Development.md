@@ -18,7 +18,7 @@ Clarifying a Core Data Model for PySAL](https://gist.github.com/ljwolf/9730be2bf
     - [ ] `cg: serialization changes to `__str__` and `__reduce__` **REQUIRES NOGR**
     - [ ] close [flagged tickets](https://github.com/pysal/pysal/issues?q=is%3Aissue+is%3Aopen+label%3Aljwolf_GSOC)
 
-Before merging current feature branch (Due before midterm deadline):
+### Before merging current feature branch (Due before midterm deadline):
 - [x] Remove unused decorators from `pysal.common`. 
 - [x] Add a `prefer_shapely` or `prefer_attributes` function to rebuild `ops.atomic` dispatch on the fly
 - [x] Verify that `ops.tabular.join` has the right docstring & UX
