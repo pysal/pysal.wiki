@@ -19,6 +19,7 @@ When: July 11-July 17
 
 - Serge (July 13-July 17)
 - James Gaboardi (July 13-July 16)
+- Dani (July 11 - July 15)
 
 
 
