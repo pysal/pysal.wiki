@@ -1,7 +1,7 @@
 # Progress
 ### Proposal Description/Timeline
 
-- <del>Generalized linear model (GLM) base class for modeling count data (Poisson model)</del>. (Week 1 & 2; ~ May 23rd - June 3rd) [Blog Post 1](http://tayloroshan.github.io/api-design.html) / [Blog Post 2](http://tayloroshan.github.io/framework.html) / [Blog Post 3](http://tayloroshan.github.io/sparse_glm.html)
+- <del>Generalized linear model (GLM) base class for modeling count data (Poisson model)</del>. (Week 1 & 2; ~ May 23rd - June 3rd) [Blog Post 1](http://tayloroshan.github.io/api-design.html) / [Blog Post 2](http://tayloroshan.github.io/framework.html) / [Blog Post 3](http://tayloroshan.github.io/sparse_glm.html) / [Blog Post 4](https://tayloroshan.github.io/more-sparse.html) / [Blog Post 5](https://tayloroshan.github.io/sparse_cat_bottleneck.html)
     - <del>Coefficient estimation via iteratively re-weighted least squared routine</del> [Feature Branch](https://github.com/TaylorOshan/pysal/tree/glm_spint/pysal/contrib/spint)
     - <del>Coefficient estimation via maximum likelihood and gradient optimization (using scipy and/or [autograd](https://github.com/HIPS/autograd))</del> **explored and pushed back to final week of optimization** [Example](https://gist.github.com/TaylorOshan/13c3b4a1d9489e03ea70ee52ecb0b61d)
     - <del>Include support for sparse matrix data structure</del> [Feature Branch](https://github.com/TaylorOshan/pysal/tree/sparse_glm_spint/pysal/contrib/spint) / [Example]
@@ -9,11 +9,10 @@
     - <del>Poisson GLM diagnostics such as AIC, BIC, deviance, log-likelihood, null deviance, deviance residuals, working residuals, etc.</del>
     - <del>Unit tests/documentation</del>
 
-- Zero flows, zero-inflation, overdispersion, and heteroskedasticity. (Week 3 & 4; ~ June 6th - June 17th) 
-    - Tests for overdispersion
-    - Poisson Pseudo Maximum Likelihood (PPML) 
-    - Zero-inflated Poisson Model
-    - Unit tests/documentation
+- Zero flows, zero-inflation, overdispersion, and heteroskedasticity. (Week 3 & 4; ~ June 6th - June 17th) [Blog Post 6](https://tayloroshan.github.io/testing.html)
+    - <del>Tests for overdispersion</del>
+    - <del>Poisson Quasi Maximum Likelihood</del>
+    - <del>Unit tests/documentation</del>
 
 - Exploratory tools. (Week 5 & 6; ~ June 20th - July 1st) 
     - Vector-based spatial autocorrelation statistic.
@@ -35,6 +34,7 @@
 - Wrap up and prepare module for release. (Week 12 & 13; ~ August 8th - August 23rd)
     - Optimize code
     - Coefficient estimation via maximum likelihood and gradient optimization (using scipy and/or [autograd](https://github.com/HIPS/autograd))
+    - Zero-inflated Poisson Model
     - Double check tests/documentation
     - Finalize educational materials and provide sample analysis workflow using exploratory tools, diagnostic tests, and formal models
 
