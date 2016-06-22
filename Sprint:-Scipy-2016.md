@@ -18,7 +18,7 @@ When: July 11-July 17
 ## Who/When Availability
 
 - Serge (July 13-July 17)
-
+- James Gaboardi (July 13-July 16)
 
 
 
