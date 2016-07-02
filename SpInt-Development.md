@@ -16,9 +16,9 @@
 
 - Exploratory tools. (Week 5 & 6; ~ June 20th - July 1st) 
     - <del>Vector-based spatial autocorrelation statistic.</del>
-    - Vector randomization for permutation-based hypothesis testing of vector spatial autocorrelation
-    - Automate origin/destination specific calibration to investigate non-stationary processes
-    - Unit tests/documentation
+    - <del>Vector randomization for permutation-based hypothesis testing of vector spatial autocorrelation</del>
+    - <del>Automate origin/destination specific calibration to investigate non-stationary processes</del>
+    - <del>Unit tests/documentation</del>
     
 - Flow-based spatial weight specifications. (Week 7 & 8; ~ July 4th - July 15th)
  - Origin-destination weights
