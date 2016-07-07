@@ -14,6 +14,7 @@ When: July 11-July 17
 - [Point Pattern Module](https://github.com/sjsrey/pysal/tree/points_contrib/pysal/contrib/points)
 - [GSOC SPIN](https://github.com/pysal/pysal/wiki/pysalgsoc16)
 - [GSOC Core Data](https://github.com/pysal/pysal/wiki/pysalgsoc16)
+- [pandas hard dependency](https://github.com/pysal/pysal/wiki/pandas)
 
 ## Who/When Availability
 
