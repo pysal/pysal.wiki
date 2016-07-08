@@ -15,6 +15,7 @@ When: July 11-July 17
 - [GSOC SPIN](https://github.com/pysal/pysal/wiki/pysalgsoc16)
 - [GSOC Core Data](https://github.com/pysal/pysal/wiki/pysalgsoc16)
 - [pandas hard dependency](https://github.com/pysal/pysal/wiki/pandas)
+- Breaking into smaller projects?
 
 ## Who/When Availability
 
