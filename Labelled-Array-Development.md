@@ -7,15 +7,15 @@ Clarifying a Core Data Model for PySAL](https://gist.github.com/ljwolf/9730be2bf
     - [x] conversion interface between pdio's df+geo and geopandas
     - [x] extensions of shapely_ext to tabular GIS operations
     - [x] Wrap/replicate spatial table operations from geopandas (sjoin)
-    - [ ] NOGR pure python/cython GIS
+    - [ ] <s>NOGR pure python/cython GIS</s> targeting a reduced DE9IM
 - [ ] work in mainline PySAL
     - [ ] make unlabelled array api consistent (shaping, typing)
     - [ ] dataframe-capable functions/methods in:
          - [x] `weights`: `from_dataframe`, `from_iterable` for polymorphic constructors
          - [ ] `spreg`: `from_formula`
-         - [ ] `ESDA`: `classify_series`, exploratory statistics `__init__` functions take series/frames
+         - [x] `ESDA`: `classify_series`, exploratory statistics `__init__` functions take series/frames
          - [x] `core`: `to_dataframe` as a file handle method
-    - [ ] `cg: serialization changes to `__str__` and `__reduce__` **REQUIRES NOGR**
+    - [ ] `cg: serialization changes to `__str__` and `__reduce__` <s>**REQUIRES NOGR**</s> does not.
     - [ ] close [flagged tickets](https://github.com/pysal/pysal/issues?q=is%3Aissue+is%3Aopen+label%3Aljwolf_GSOC)
 
 ### Before merging current feature branch (Due before midterm deadline):
