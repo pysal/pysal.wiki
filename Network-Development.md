@@ -31,11 +31,11 @@ The Graph class uses a dict-of-dict-of-dict data structure.
 ---
 
 
-# Example `pysal.Network` Notebooks -- James Gaboardi
-## [Automating Multiple Single-Objective Spatial Optimization Models for Efficiency and Reproducibility](http://nbviewer.jupyter.org/github/jGaboardi/AAG_16/blob/master/AAG_16.ipynb)
+## Example `pysal.Network` Notebooks -- James Gaboardi
+### [Automating Multiple Single-Objective Spatial Optimization Models for Efficiency and Reproducibility](http://nbviewer.jupyter.org/github/jGaboardi/AAG_16/blob/master/AAG_16.ipynb)
 #### Integration of `pysal.Network` and `Gurobi` with visualizations in `bokeh` for AAG16
 
-## [Integrating PySAL.Network with Gurobi, CPLEX, & COIN-OR for optimization of the p-Center facility location problem](http://nbviewer.jupyter.org/github/jGaboardi/Facility_Location/blob/master/PySAL.Network_%26_Spatial_Optimization.ipynb)
+### [Integrating PySAL.Network with Gurobi, CPLEX, & COIN-OR for optimization of the p-Center facility location problem](http://nbviewer.jupyter.org/github/jGaboardi/Facility_Location/blob/master/PySAL.Network_%26_Spatial_Optimization.ipynb)
 #### Comparing `Gurobi`, `CPLEX`, and `COIN-OR` solutions with cost matrices produced in `pysal.Network`
 
 ---
