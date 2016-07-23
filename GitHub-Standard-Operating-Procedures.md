@@ -89,6 +89,7 @@ If you'd like to not notify other developers about your tests, you can remove em
 
 - After you have pushed your branch up to your personal GitHub account, you can issue a pull request on GitHub. Details on how to do so are described [here](https://help.github.com/articles/using-pull-requests).
 - If the pull request is closing an issue, include a comment with ```fixes #issue_number```.  This comment will close the issue when the pull request is merged.  For more information see [here](https://github.com/blog/1506-closing-issues-via-pull-requests)
+- Another dev will review your PR and either merge it, or provide you feedback. **Do not merge your own PR** as this way we can increase the review of code going into the project. If you have not received feedback on your PR in a timely fashion, feel free to assign a dev to review it or reach out to another dev to do so.
 - If your pull request has been reviewed, merged and closed, your contributions will now be in  the organization ```dev``` branch
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
