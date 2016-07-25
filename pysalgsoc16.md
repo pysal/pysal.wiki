@@ -35,6 +35,6 @@ Lead Mentor: [Serge Rey](http://github.com/sjsrey )
 Mentor: [Jason Laura](https://github.com/jlaura)  
 Mentor: [Philip Stephens](https://github.com/pastephens)
 
-Weekly Meetings: Mondays 1930 UTC
+Weekly Meetings: Mondays 2130 UTC
 
 
