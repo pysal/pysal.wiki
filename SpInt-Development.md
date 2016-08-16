@@ -21,14 +21,12 @@
     - <del>Unit tests/documentation</del>
     
 - Flow-based spatial weight specifications. (Week 7 & 8; ~ July 4th - July 15th)
- - Origin-destination weights
- - Network origin-destination weights
- - Unit tests/documentation
+ - <del>Origin-destination weights></del>
+ - <del>Network origin-destination weights</del>
+ - <del>Unit tests/documentation</del>
 
 - Spatial autoregressive (SAR) specifications. (Week 9 & 10 & 11; ~ July 18th - August 5th)
-    - Log-normal SAR
-    - Poisson SAR model
-    - Poisson SAR gravity model
+    - <del>Log-normal SAR</del> (Not production ready, but explored)
     - Unit tests/documentation
 
 - Wrap up and prepare module for release. (Week 12 & 13; ~ August 8th - August 23rd)
