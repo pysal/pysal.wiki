@@ -29,7 +29,7 @@ At this point in time, the BDFL sees three possible paths forward:
 
 ### Jupyter model
 
-The transition of the iPython project into the [Jupyter](https://github.com/jupyter) project provides an impressive example of a major code base that underwent  substantial refactoring, and not only lived but came out stronger for the effort. Learning from this experience would seen a wise route to travel in our consideration of how/if to refactor PySAL.
+The transition of the iPython project into the [Jupyter](https://github.com/jupyter) project provides an impressive example of a major code base that underwent  substantial refactoring, and not only lived but came out stronger for the effort. Learning from this experience would seem a wise route to travel in our consideration of how/if to refactor PySAL.
 * jupyter (meta-package that installs)
   * notebook
   * qtconsole
@@ -84,7 +84,7 @@ We would likely benefit from adopting a similar directory structure across each 
 * greater attribution and credit for the maintainer
 * broader ownership of the project
 * relaxing of dependency restrictions
-* modularlization of the code base
+* modularization of the code base
 * shorter test cycles
 
 
