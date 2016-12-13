@@ -1,6 +1,37 @@
-# [DRAFT] Proposal to Refactor PySAL Code Base
 
-This document proposes the refactoring of PySAL code base.
+
+# PEP 12:  Refactor PySAL Code Base
+
+
+| PEP | 12     |
+| :------------- | :------------- |
+| Title       | Refactor PySAL Code Base
+| Author | Serge Rey |
+| Status | Draft |
+| Type   | Infrastructure |
+| Created | 2016-11-28 |
+| Post-History | 2016-11-28  |
+
+**Contents**
+
+- [Motivation](#motivation)
+- [Approaches](#approaches)
+	- [Jupyter model](#jupyter-model)
+		- [How might this look for PySAL](#how-might-this-look-for-pysal)
+		- [Benefits](#benefits)
+		- [Costs](#costs)
+	- [Monolithic Contrib Integration](#monolithic-contrib-integration)
+		- [Benefits](#benefits)
+		- [Costs](#costs)
+	- [Status  quo](#status-quo)
+		- [Benefits](#benefits)
+		- [Costs](#costs)
+- [Questions/Concerns](#questionsconcerns)
+- [Proposed Schedule](#proposed-schedule)
+
+
+
+
 
 ## Motivation
 
