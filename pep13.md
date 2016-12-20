@@ -1,23 +1,6 @@
 
-
-
-# PEP 13: Refactor PySAL Using Submodules
-
-
-| PEP | 13     |
-| :------------- | :------------- |
-| Title       | Refactor PySAL Using Submodules |
-| Author | Serge Rey |
-| Status | Draft |
-| Type   | Infrastructure |
-| Created | 2016-12-16 |
-| Post-History | 2016-12-16  |
-
-**Contents**
-
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-- [PEP 13: Refactor PySAL Using Submodules](#pep-13-refactor-pysal-using-submodules)
 	- [Introduction](#introduction)
 	- [Structure of PySAL Organizational account](#structure-of-pysal-organizational-account)
 		- [Relationships](#relationships)
@@ -54,6 +37,7 @@ The public PySAL repositories would consist of
 | pysal-points | point pattern analysis |
 | pysal-network | spatial analysis on networks |
 | region | regionalization |
+| pysal-examples | example datasets |
 
 ### Relationships
 
@@ -82,6 +66,7 @@ or
 or
 
 `conda install pysal-points pysal-viz`
+
 
 
 ## Package naming conventions
