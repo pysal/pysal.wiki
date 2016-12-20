@@ -1,19 +1,32 @@
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-	- [Introduction](#introduction)
-	- [Structure of PySAL Organizational account](#structure-of-pysal-organizational-account)
-		- [Relationships](#relationships)
-		- [Use cases](#use-cases)
-			- [All in one installation](#all-in-one-installation)
-			- [Pick and choose](#pick-and-choose)
-	- [Package naming conventions](#package-naming-conventions)
-	- [Standards for Top-Level PySAL repositories](#standards-for-top-level-pysal-repositories)
-		- [Code layout](#code-layout)
-		- [Testing conventions](#testing-conventions)
-		- [Documentation](#documentation)
+# PEP 13: Refactor PySAL Using Submodules
 
-<!-- /TOC -->
+
+| PEP | 13     |
+| :------------- | :------------- |
+| Title       | Refactor PySAL Using Submodules |
+| Author | Serge Rey |
+| Status | Draft |
+| Type   | Infrastructure |
+| Created | 2016-12-16 |
+| Post-History | 2016-12-20  |
+
+**Contents**
+
+
+- [Introduction](#introduction)
+- [Structure of PySAL Organizational account](#structure-of-pysal-organizational-account)
+	- [Relationships](#relationships)
+	- [Use cases](#use-cases)
+		- [All in one installation](#all-in-one-installation)
+		- [Pick and choose](#pick-and-choose)
+- [Package naming conventions](#package-naming-conventions)
+- [Standards for Top-Level PySAL repositories](#standards-for-top-level-pysal-repositories)
+	- [Code layout](#code-layout)
+	- [Testing conventions](#testing-conventions)
+	- [Documentation](#documentation)
+
 
 
 ## Introduction
