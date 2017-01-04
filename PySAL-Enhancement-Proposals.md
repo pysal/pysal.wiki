@@ -1,4 +1,3 @@
-## PySAL Enhancement Proposals (PEP)
 * PEP 001 Spatial Dynamics Module
 * PEP 002 Residential Segregation Module
 * PEP 003 Spatial Smoothing Module
