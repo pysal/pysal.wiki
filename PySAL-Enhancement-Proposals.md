@@ -1,14 +1,14 @@
-* PEP 001 Spatial Dynamics Module
-* PEP 002 Residential Segregation Module
-* PEP 003 Spatial Smoothing Module
-* PEP 004 Geographically Nested Inequality based on the Geary Statistic
-* PEP 005 Space Time Event Clustering Module
-* PEP 006 Kernel Density Estimation
-* PEP 007 Spatial Econometrics
-* PEP 008 Spatial Database Module
-* PEP 009 Add Python 3.x Support
-* PEP 010 Add pure Python rtree
-* PEP 011 Move from Google Code to Github
+* [PEP 001 Spatial Dynamics Module](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0001.html)
+* [PEP 002 Residential Segregation Module](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0002.html)
+* [PEP 003 Spatial Smoothing Module](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0003.html)
+* [PEP 004 Geographically Nested Inequality based on the Geary Statistic](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0004.html)
+* [PEP 005 Space Time Event Clustering Module](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0005.html)
+* [PEP 006 Kernel Density Estimation](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0006.html)
+* [PEP 007 Spatial Econometrics](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0007.html)
+* [PEP 008 Spatial Database Module](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0008.html)
+* [PEP 009 Add Python 3.x Support](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0009.html)
+* [PEP 010 Add pure Python rtree](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0010.html)
+* [PEP 011 Move from Google Code to Github](http://pysal.readthedocs.io/en/latest/developers/pep/pep-0011.html)
 * [PEP 012 Refactor PySAL Code Base](https://github.com/pysal/pysal/wiki/refactor)
 * [PEP 013 Refactor PySAL Using Submodules](https://github.com/pysal/pysal/wiki/PEP-13:-Refactor-PySAL-Using-Submodules) 
 * [PEP 014 PySAL Integrations](https://github.com/pysal/pysal/wiki/PEP-14:--PySAL-Integrations)
