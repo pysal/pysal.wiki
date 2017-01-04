@@ -12,7 +12,7 @@
 - [Weights Abstraction](https://github.com/pysal/pysal/wiki/AbstractionWeights)
 - [Point Pattern Module](https://github.com/sjsrey/pysal/tree/points_contrib/pysal/contrib/points)
 - [PySAL Vizualization](https://github.com/pysal/pysal/wiki/PySAL-Visualization-Project)
-- [Google Summer of Code 2016 Projects](https://github.com/pysal/pysal/wiki/pysalgsoc16)
+- <s>[Google Summer of Code 2016 Projects](https://github.com/pysal/pysal/wiki/pysalgsoc16)</s>
 - <s>[Porting to Python 3](https://github.com/pysal/pysal/wiki/Converting-2-to-3-Notes)</s>
 
 ## Developer Meetings
