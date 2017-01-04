@@ -8,8 +8,7 @@
 
 
 ## Development Threads
-
-- [Refactoring proposal](https://github.com/pysal/pysal/wiki/refactor)
+- [PySAL Enhancement Proposals](https://github.com/pysal/pysal/wiki/PySAL-Enhancement-Proposals)
 - [Weights Abstraction](https://github.com/pysal/pysal/wiki/AbstractionWeights)
 - [Point Pattern Module](https://github.com/sjsrey/pysal/tree/points_contrib/pysal/contrib/points)
 - [PySAL Vizualization](https://github.com/pysal/pysal/wiki/PySAL-Visualization-Project)
