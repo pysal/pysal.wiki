@@ -39,7 +39,7 @@ The public PySAL repositories would consist of
 | Repository | Description     |
 | :------------- | :------------- |
 | pysal       | meta-package       |
-| pysal-core       | base library modules       |
+| [pysal-core](https://github.com/pysal/pysal_core)       | base library modules       |
 | esda       | exploratory spatial data analysis       |
 | mapclassify | map classification |
 | spreg  | spatial econometrics |
