@@ -115,6 +115,24 @@ PySAL has relied on nose for integration tests, so the directory structure given
 
 In contrast to the current approach where documentation is built across all the submodules to generate the PySAL documentation, this new model would have lighter weight documentation for the meta project that would simply link to the documentation of the individual modules. Maintainers would be reponsible for the documentation of each module.
 
+## Example of refactoring
+
+This example uses the points-contrib module:
+
+
+
+```
+ 
+git clone git@github.com:sjsrey/pysal.git pysal-copy
+mv pysal-copy pysal-points
+cd pysal-points
+git fetch origin
+git branch -a
+git checkout -b points origin/points_contrib
+git filter-branch --subdirectory-filter pysal/contrib/points -- --all
+
+
+```
 
 [call]: https://github.com/pysal/pysal/wiki/refactor
 [submodules]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
