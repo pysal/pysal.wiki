@@ -93,7 +93,7 @@ If you'd like to not notify other developers about your tests, you can remove em
 - If your pull request has been reviewed, merged and closed, your contributions will now be in  the organization ```dev``` branch
 - At this point on your client you can go ahead and delete the branch
   ```git branch -d bugfix```
-- You will also want to pull from the organization ```dev``` branch to have these changes reflected in your local (laptop/desktop) master branch:
+- You will also want to pull from the organization ```dev``` branch to have these changes reflected in your local (laptop/desktop) `dev` branch:
    -  ```git checkout dev```
    -  ```git pull --rebase upstream dev```
 - Then push from your local client to your GitHub account
