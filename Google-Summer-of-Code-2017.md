@@ -89,7 +89,7 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-Mentors: [David Folch](https://github.com/dfolch), [Jay Laura](https://github.com/jlaura)
+Mentors: 
 
 ### Geovisualization Module
 
@@ -116,7 +116,7 @@ Specific activities for the viz project include:
 
 Difficulty level: **intermediate**
 
-Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Philip Stephens](https://github.com/pastephens)
+Mentors: 
 
 ### Space-Time Analytics and Visualization
 
@@ -133,7 +133,7 @@ Specific activities:
 
 Difficulty level: **intermediate**
 
-Mentors: [Serge Rey](https://github.com/sjsrey), [Philip Stephens](https://github.com/pastephens)
+Mentors: [Serge Rey](https://github.com/sjsrey)
 
 ### Integrating R-style Formulas Into PySAL
 
@@ -173,7 +173,7 @@ likely require significant work *beyond* GSoC, so be prepared!
 Expected outcomes: a new R-Style formula API for PySAL, likely implemented
 as a contrib module.
 
-Mentors: [Carson Farmer](https://github.com/carsonfarmer), [David Folch](https://github.com/dfolch)
+Mentors: 
 
 ### Other
 
