@@ -171,16 +171,27 @@ refactoring, documentation writing, etc. is all required. This project will
 likely require significant work *beyond* GSoC, so be prepared!
 
 Expected outcomes: a new R-Style formula API for PySAL, likely implemented
-as a contrib module.
+as a separate module.
 
-Mentors: 
+Mentors: @ljwolf
+
+### Bayesian Spatial Models
+
+Many of the models in `pysal.spreg` have long been able to be estimated using Bayesian methods. However, due to the lack of support for the simultaneous autoregressive specifications in common Bayesian spatial analysis packages, many statistical users end up writing custom Gibbs samplers for new model specifications. 
+
+To help the Bayesian computation community in Python and the spatial analysis community generally, a project demonstrating implementations of the common SAR specifications in `pysal.spreg`, in addition to spatial gaussian process models, would provide a set of common reference implementations for Bayesian Spatial Econometrics. These implementations could target either [PyMC3](https://github.com/pymc-devs/pymc3) or [Stan](https://github.com/stan-dev/pystan), but the goal would be to provide examples that allow HMC techniques to be used to estimate common spatial econometric models. 
+
+To make these estimation techniques efficient, we anticipate interested candidates possibly needing familiarity with sparse matrix techniques & libraries in python, namely `theano.sparse` and `scipy.sparse`. This module may be rolled together with with the new multilevel SAR-Error model estimators in [`spvcm`](https://github.com/pysal/spvcm). Together, this would include any custom classes, distributions, or utilities required to state & estimate models efficiently in either PyMC3 or Stan, as well as examples demonstrating how to do so. 
+
+Mentors: @ljwolf
+
 
 ### Other
 
 PySAL is an open source project and as such we invite contributions from any
 interested developer. If you have an idea for an enhancement for PySAL please
 contact one of the [developers](https://github.com/orgs/pysal/people) to
-discuss the possibilities for the project in GSOC16.
+discuss the possibilities for the project in GSOC17.
 
 Some of the above guidelines were 'borrowed' from previously successful GSoC
 Mentoring Organizations, such as [Julia](http://julialang.org) and
