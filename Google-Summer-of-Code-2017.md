@@ -5,7 +5,7 @@
 [Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/).
 This is the second year PySAL will be seeking to participate, and we hope
 to again work under the umbrella of the
-[Python Software Foundation](http://python-gsoc.org/)) (PSF).
+[Python Software Foundation](http://python-gsoc.org/) (PSF).
 
 ## Introduction
 
