@@ -110,13 +110,13 @@ project as the visualization space is one that is constantly evolving.
 
 Specific activities for the viz project include:
 
-- Refinement and extension of the matplotlib interface
+- Refinement and extension of the matplotlib interface (e.g. legends, views for analytics, regression object plots)
 - Development of interactive visualizations in jupyter
 - Exploration of potential interfaces for alternative packages (e.g., Bokeh, folium, D3)
 
 Difficulty level: **intermediate**
 
-Mentors: 
+Mentors: [Dani Arribas-Bel](https://github.com/darribas)
 
 ### Space-Time Analytics and Visualization
 
@@ -185,6 +185,21 @@ To make these estimation techniques efficient, we anticipate interested candidat
 
 Mentors: [ljwolf](https://github.com/ljwolf)
 
+### Explicitly spatial unsupervised learning (regionalization)
+
+The field of regionalization ([Duque, Ramos, & Suriñach, 2007](http://darribas.org/gds16/notes/Class_07.html#duque2007supervised)) is a subdomain that aims to bring space explicitly into the grouping of observations into consistent categories. In essence, the idea is to cluster observations based on a given set of attributes --similar to how it would be performed in traditional unsupervised learning-- but to restrict the groupings by imposing a spatial constraint (usually, the observations be contiguous geographically). The result is thus the geographic aggregation of small areas into consistent and coherent regions.
+
+Currently, there is an excellent package purely written in Python ([`clusterpy`](http://www.rise-group.org/risem/clusterpy/)). However, it is Python 2 compatible only and it is not fully integrated with `PySAL`, so the workflow is not smooth to work with the rest of the eco-system (e.g. `PySAL`/`geopandas` data structures), ultimately compromising its more general adoption.
+
+This project will focus on three specific lines of work:
+
+* Designing and implementing an architecture for `clusterpy` that allows it to be fully integrated in the pydata-geo eco-system (e.g. `PySAL`/`geopandas`).
+* Allowing `clusterpy` functionality to be Python 3 compatible.
+* Extending the suite of regionalization algorithms implemented.
+
+Difficulty level: **intermediate/advanced**
+
+Mentors: [Dani Arribas-Bel](https://github.com/darribas)
 
 ### Other
 
