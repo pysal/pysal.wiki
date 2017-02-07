@@ -89,7 +89,8 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-Mentors: 
+Mentors: [Serge Rey](https://github.com/sjsrey)
+
 
 ### Geovisualization Module
 
@@ -199,7 +200,8 @@ This project will focus on three specific lines of work:
 
 Difficulty level: **intermediate/advanced**
 
-Mentors: [Dani Arribas-Bel](https://github.com/darribas)
+Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Serge Rey](https://github.com/sjsrey)
+
 
 ### Other
 
