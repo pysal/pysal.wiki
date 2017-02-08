@@ -187,8 +187,7 @@ To make these estimation techniques efficient, we anticipate interested candidat
 Skills:
 - Familiarity with Theano, Numpy, Stan, and PyMC3
 - Background or familiarity with econometric methods and techniques
-- Basic understanding of Bayesian statistics, particularly Bayesian linear models or Gaussian process models
-- 
+- Basic understanding of Bayesian statistics, particularly Bayesian linear models or Gaussian process models 
 
 Related Readings:
 - Bannerjee, G. and B. Carlin and A. Gelfand. 2014. *Hierarchical Modeling and Analysis for Spatial Data*
