@@ -117,7 +117,7 @@ Specific activities for the viz project include:
 
 Difficulty level: **intermediate**
 
-Mentors: [Dani Arribas-Bel](https://github.com/darribas)
+Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Levi John Wolf](https://github.com/ljwolf)
 
 ### Space-Time Analytics and Visualization
 
