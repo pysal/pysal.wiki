@@ -193,6 +193,8 @@ Related Readings:
 - Bannerjee, G. and B. Carlin and A. Gelfand. 2014. *Hierarchical Modeling and Analysis for Spatial Data*
 - LeSage, J. 2010. *Introduction to Spatial Econometrics*
 
+Difficulty Level: **intermediate**
+
 Mentors: [Levi John Wolf](https://github.com/ljwolf)
 
 ### Explicitly spatial unsupervised learning (regionalization)
