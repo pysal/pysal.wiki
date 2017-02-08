@@ -119,22 +119,6 @@ Difficulty level: **intermediate**
 
 Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Levi John Wolf](https://github.com/ljwolf)
 
-### Space-Time Analytics and Visualization
-
-The package [Space-Time Analysis of Regional Systems (STARS)](https://github.com/sjsrey/stars) served as one of the motivations for PySAL as many of the space-time analytical methods from STARS formed the beginnings of the spatial-dynamics module of PySAL. STARS development was put on hold so that efforts could be concentrated on the growth of PySAL. The plan has always been to return to STARS and rebuild a new version by replacing the internal computational modules with the enhanced versions in PySAL.
-
-This effort will align with a recent [NSF project](http://sjsrey.github.io/pages/research.html) to build a new version of STARS that uses PySAL as its main dependency. This will be in the same spirit as the approach used to build the [GeoDaSpace](https://geodacenter.asu.edu/geodaspaceimg) project that wraps key functionality from the [spreg](http://pysal.readthedocs.org/en/latest/library/spreg/index.html) module in PySAL with a user friendly interface.
-
-Specific activities:
-
-- Refactor core analytical functionality of STARS to use PySAL.spatial_dynamics (and related modules)
-- Explore alternative visualization toolkits that update the current visualization capabilities of STARS
-- Redesign space-time data structures of STARS with a possible upstream push back to PySAL
-
-
-Difficulty level: **intermediate**
-
-Mentors: [Serge Rey](https://github.com/sjsrey)
 
 ### Integrating R-style Formulas Into PySAL
 
@@ -195,7 +179,7 @@ Related Readings:
 
 Difficulty Level: **intermediate**
 
-Mentors: [Levi John Wolf](https://github.com/ljwolf)
+Mentors: [Levi John Wolf](https://github.com/ljwolf), [Serge Rey](https://github.com/sjsrey)
 
 ### Explicitly spatial unsupervised learning (regionalization)
 
