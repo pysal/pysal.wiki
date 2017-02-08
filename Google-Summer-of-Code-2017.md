@@ -89,7 +89,8 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-Mentors: [Serge Rey](https://github.com/sjsrey)
+Mentors: [Serge Rey](https://github.com/sjsrey), [Levi John Wolf](https://github.com/ljwolf)
+
 
 
 ### Geovisualization Module
@@ -118,47 +119,6 @@ Specific activities for the viz project include:
 Difficulty level: **intermediate**
 
 Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Levi John Wolf](https://github.com/ljwolf)
-
-
-### Integrating R-style Formulas Into PySAL
-
-Since version 0.5.0, [statsmodels](http://statsmodels.sourceforge.net) allows
-users to fit statistical models using `R`-style formulas. Internally,
-statsmodels uses the [patsy](http://patsy.readthedocs.org/) package to convert
-formulas and data to the matrices that are used in model fitting. The formula
-framework is quite powerful, and full description of the formula language can
-be found in the [patsy docs](http://patsy.readthedocs.org/). The goal of this
-GSoC Project Idea is to integrate R-Style formula into PySAL in a similar way
-to statsmodels.
-
-Statsmodels uses a separate `formula` module instead of the usual statsmodels
-API. The models wrapped in the formula module accept a string which describes
-the model in terms of a `patsy` formula. They also accept a `df` argument which
-takes a [pandas](http://pandas.pydata.org) data frame. There are a few key
-differences between statsmodels and PySAL (namely the spatial component), and
-so this project will likely involve a significant amount of 'scoping' of the
-problem to decide exactly how to proceed (e.g., do we integrate
-[GeoPandas](http://geopandas.org)/Pandas data frames or stick with existing
-internal PySAL data structures?).
-
-Specific activities/goals include:
-
-- scoping activities (i.e., how to proceed)
-- development of formula-based API
-- integration of patsy, pandas, geopandas?
-- test building
-- developing formula-based documentation
-
-Difficulty level: **advanced**
-
-This is a large project. Knowledge or R-Style formulas, model-building, code
-refactoring, documentation writing, etc. is all required. This project will
-likely require significant work *beyond* GSoC, so be prepared!
-
-Expected outcomes: a new R-Style formula API for PySAL, likely implemented
-as a separate module.
-
-Mentors: [Levi John Wolf](https://github.com/ljwolf)
 
 ### Bayesian Spatial Models
 
