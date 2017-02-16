@@ -44,7 +44,7 @@ This structure combines *simplicity* and ease of use, implemented in the end-use
 - Directional LISA
 - Time series (spatial dynamics)
 - Point Patterns
-- Weightsg)
+- Weights
   - Cardinalities
     - choropleths
     - histogram
