@@ -23,6 +23,11 @@ This structure combines *simplicity* and ease of use, implemented in the end-use
   - Choropleth
   - LISA
   - Join Count (BW)
+  - Regression maps:
+      - residual
+      - fit & observed paired view
+      - leverage
+      - Indirect/Direct Effects map (sum of diagonal/off diagonal of filter matrix)
 - Scatter Plots
   - Moran
   - Space-Time LISA
@@ -37,6 +42,7 @@ This structure combines *simplicity* and ease of use, implemented in the end-use
 - Densities
     - Simulated differences in expected densities given change in conditions (KTW Fig. 2)
     - [marginal densities for scatterplots](http://stackoverflow.com/questions/8545035/scatterplot-with-marginal-histograms-in-ggplot2)
+    - Direct/Indirect effect densities
 - Lorenz Curve (GINI)
 - Rank Paths (graphs/networks)
 - [Trajectory Paths](http://i.imgur.com/QSoTz2P.jpg)
