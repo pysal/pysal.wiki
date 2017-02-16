@@ -112,7 +112,7 @@ project as the visualization space is one that is constantly evolving.
 
 Specific activities for the viz project include:
 
-- Refinement and extension of the matplotlib interface (e.g. legends, views for analytics, regression object plots)
+- Refinement and extension of the matplotlib interface (e.g. legends, [views for analytics](https://github.com/pysal/pysal/wiki/PySAL-Visualization-Project#common-views), regression object plots)
 - Development of interactive visualizations in jupyter
 - Exploration of potential interfaces for alternative packages (e.g., Bokeh, folium, D3)
 
