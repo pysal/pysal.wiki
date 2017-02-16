@@ -27,14 +27,24 @@ This structure combines *simplicity* and ease of use, implemented in the end-use
   - Moran
   - Space-Time LISA
   - Bivariate LISA
+  - Pairwise regression plots
+  - Four-plot statistical summary for regression
+       - residual vs. fit
+       - standard residual vs. fit
+       - Quantile-Quantile
+       - Residuals vs. leverage (if leverage is available)
+  - Observed vs. simulated envelopes (e.g. [King Tomz, and Wittenberg(2002), (KTW)](http://gking.harvard.edu/files/making.pdf))
 - Densities
+    - Simulated differences in expected densities given change in conditions (KTW Fig. 2)
+    - [marginal densities for scatterplots](http://stackoverflow.com/questions/8545035/scatterplot-with-marginal-histograms-in-ggplot2)
 - Lorenz Curve (GINI)
 - Rank Paths (graphs/networks)
+- ![Trajectory Paths](http://imgur.com/a/lHrTl.jpg)
 - Rose Diagram
 - Directional LISA
 - Time series (spatial dynamics)
 - Point Patterns
-- Weights
+- Weightsg)
   - Cardinalities
     - choropleths
     - histogram
