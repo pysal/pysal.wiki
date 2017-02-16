@@ -39,7 +39,7 @@ This structure combines *simplicity* and ease of use, implemented in the end-use
     - [marginal densities for scatterplots](http://stackoverflow.com/questions/8545035/scatterplot-with-marginal-histograms-in-ggplot2)
 - Lorenz Curve (GINI)
 - Rank Paths (graphs/networks)
-- ![Trajectory Paths](http://imgur.com/a/lHrTl.jpg)
+- [Trajectory Paths](http://i.imgur.com/QSoTz2P.jpg)
 - Rose Diagram
 - Directional LISA
 - Time series (spatial dynamics)
