@@ -89,7 +89,7 @@ needed.
 Expected outcomes: a set of production-ready tests and data generating functions
 for PPA to rival other languages/packages!
 
-Mentors: [Serge Rey](https://github.com/sjsrey), [Levi John Wolf](https://github.com/ljwolf)
+Mentors: [Serge Rey](https://github.com/sjsrey), [Levi John Wolf](https://github.com/ljwolf), [Taylor Oshan](https://github.com/tayloroshan)
 
 
 
@@ -118,7 +118,7 @@ Specific activities for the viz project include:
 
 Difficulty level: **intermediate**
 
-Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Levi John Wolf](https://github.com/ljwolf)
+Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Levi John Wolf](https://github.com/ljwolf), , [Taylor Oshan](https://github.com/tayloroshan)
 
 ### Bayesian Spatial Models
 
