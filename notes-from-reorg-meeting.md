@@ -38,5 +38,3 @@
       - leverage shim classes to convert objects into the format we need to plot
       - this way, things don't depend on viz and viz doesn't depend on things, it just consumes objects
       - you wouldn't try to pass a non-markov object to plot_markov, but all viz effort would be concentrated in a package with common dependences & a shared api. 
-- markov testing
-  - reducibility
