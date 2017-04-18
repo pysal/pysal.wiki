@@ -155,7 +155,7 @@ This project will focus on three specific lines of work:
 
 Difficulty level: **intermediate/advanced**
 
-Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Serge Rey](https://github.com/sjsrey)
+Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Serge Rey](https://github.com/sjsrey), [Levi John Wolf](https://github.com/ljwolf)
 
 
 ### Other
