@@ -1,4 +1,4 @@
-# PySAL 3.0: Onwards and Upwards
+# DRAFT: PySAL 3.0: Onwards and Upwards
 
 This document provides a roadmap for the future development of the Python Spatial Analysis Library PySAL.
 
