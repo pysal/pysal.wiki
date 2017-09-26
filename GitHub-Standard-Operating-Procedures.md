@@ -2,7 +2,7 @@
 PySAL went to the [Pull Request model](https://help.github.com/articles/using-pull-requests) at the 2013 SciPy Conference. Basically this involves the following components.
 
  - The organization GitHub account that has the [master branch](https://github.com/pysal/pysal). 
- - Releases are made via tags out of master.
+ - Releases are made via [tags](https://github.com/pysal/pysal/releases) out of master.
 
 A high level overview of our model and these components is as follows. All work will be submitted via pull requests.
 Developers will work on branches on their local clients, push these branches to their GitHub repos and issue a pull request to the organization GitHub account. One of the other developers must review the Pull Request and merge it or, if there are issues, discuss them with the submitter. This will ensure that the developers have a better understanding of the code base *and* we catch problems before they enter ```master```.
