@@ -175,14 +175,14 @@ compatible with that of PySAL.
 
 ## Timeline
 
-- January 19-February 9 organizations apply
-- Feruary 27 organizations announced
+- January 4-19- sub-organization applications due
+- February 12 organizations announced
 - February 27-March 20 students discuss applications with mentoring organizations
-- March 20 - April 3 Student application period
-- May 4 Accepted student proposals announced
-- May 5 - May 29 community bonding
-- May 30 - Aug 29 coding
-- September 6 results announced
+- March 12 - March 27 Student application period
+- April 23 Accepted student proposals announced
+- April 23 - May 13 community bonding
+- May 14 - Aug 14 coding
+- August 22 results announced
 
 Source: https://summerofcode.withgoogle.com
 
