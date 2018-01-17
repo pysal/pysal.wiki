@@ -120,8 +120,7 @@ Some of the above guidelines were 'borrowed' from previously successful GSoC
 Mentoring Organizations, such as [Julia](http://julialang.org) and
 [Statsmodels](http://statsmodels.sourceforge.net).
 
-\* Note: spatstat is licenced under the Gnu GPL, so its code base is not
-compatible with that of PySAL.
+
 
 
 ## Timeline
