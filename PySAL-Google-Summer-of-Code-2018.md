@@ -84,7 +84,7 @@ Specific activities for the viz project include:
 
 Difficulty level: **intermediate**
 
-Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Levi John Wolf](https://github.com/ljwolf), , [Taylor Oshan](https://github.com/tayloroshan)
+Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Levi John Wolf](https://github.com/ljwolf),[Taylor Oshan](https://github.com/tayloroshan)
 
 ### Bayesian Spatial Models
 
