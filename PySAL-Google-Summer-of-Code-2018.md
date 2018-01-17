@@ -114,7 +114,7 @@ Mentors: [Levi John Wolf](https://github.com/ljwolf), [Serge Rey](https://github
 PySAL is an open source project and as such we invite contributions from any
 interested developer. If you have an idea for an enhancement for PySAL please
 contact one of the [developers](https://github.com/orgs/pysal/people) to
-discuss the possibilities for the project in GSOC17.
+discuss the possibilities for the project in GSOC18.
 
 Some of the above guidelines were 'borrowed' from previously successful GSoC
 Mentoring Organizations, such as [Julia](http://julialang.org) and
