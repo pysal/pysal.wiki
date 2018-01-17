@@ -59,40 +59,6 @@ interest in the subject area and involved technologies will be helpful!
 
 
 
-### Point Pattern Analysis (PPA) Module
-
-Point pattern analysis (PPA) is the study of the spatial arrangements of
-points in (usually 2D) space. Currently, there are very few options for
-conducting comprehensive PPA in Python. A
-[preliminary module](https://github.com/sjsrey/pysal/tree/points_contrib/pysal/contrib/points)
-has been developed for PySAL which is a first step in this direction, however,
-extension of this module with unit-tests, examples, new functions/statistical
-tests, etc would be an excellent GSoC project. The goal is not neccesarily to
-be as comprehensive as say R's [spatstat](https://github.com/spatstat/spatstat)\*
-package, but to support as much of the PPA workflow as possible in Python.
-
-Specific activities/goals include:
-
-- additional tests/additional test coverage
-- optimization of envelopes and simulation based inference
-- algorithmic improvements and speedups
-- additional statistical tests and generating processes
-- development of educational resources
-
-Difficulty level: **beginner to intermediate**
-
-Knowledge of PPA theory and mathematical/statistical properties of 2D
-point processes is required. The primary goal at this stage is API
-development and extensions of tests, optimizations may be done as
-needed.
-
-Expected outcomes: a set of production-ready tests and data generating functions
-for PPA to rival other languages/packages!
-
-Mentors: [Serge Rey](https://github.com/sjsrey), [Levi John Wolf](https://github.com/ljwolf), [Taylor Oshan](https://github.com/tayloroshan)
-
-
-
 ### Geovisualization Module
 
 PySAL was originally conceived as a library implementing advanced spatial
@@ -141,21 +107,6 @@ Difficulty Level: **intermediate**
 
 Mentors: [Levi John Wolf](https://github.com/ljwolf), [Serge Rey](https://github.com/sjsrey)
 
-### Explicitly spatial unsupervised learning (regionalization)
-
-The field of regionalization ([Duque, Ramos, & Suriñach, 2007](http://darribas.org/gds16/notes/Class_07.html#duque2007supervised)) is a subdomain that aims to bring space explicitly into the grouping of observations into consistent categories. In essence, the idea is to cluster observations based on a given set of attributes --similar to how it would be performed in traditional unsupervised learning-- but to restrict the groupings by imposing a spatial constraint (usually, the observations be contiguous geographically). The result is thus the geographic aggregation of small areas into consistent and coherent regions.
-
-Currently, there is an excellent package purely written in Python ([`clusterpy`](http://www.rise-group.org/risem/clusterpy/)). However, it is Python 2 compatible only and it is not fully integrated with `PySAL`, so the workflow is not smooth to work with the rest of the eco-system (e.g. `PySAL`/`geopandas` data structures), ultimately compromising its more general adoption.
-
-This project will focus on three specific lines of work:
-
-* Designing and implementing an architecture for `clusterpy` that allows it to be fully integrated in the pydata-geo eco-system (e.g. `PySAL`/`geopandas`).
-* Allowing `clusterpy` functionality to be Python 3 compatible.
-* Extending the suite of regionalization algorithms implemented.
-
-Difficulty level: **intermediate/advanced**
-
-Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Serge Rey](https://github.com/sjsrey), [Levi John Wolf](https://github.com/ljwolf)
 
 
 ### Other
