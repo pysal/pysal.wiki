@@ -107,6 +107,11 @@ Difficulty Level: **intermediate**
 
 Mentors: [Levi John Wolf](https://github.com/ljwolf), [Serge Rey](https://github.com/sjsrey)
 
+### PySAL Refactoring
+We have begun a major refactoring of the library as described [here](
+https://github.com/pysal/pysal/wiki/pysal3). This project would be perfect for a student who is interested in learning how a library can be redesigned for improved modularity, while maintaining backwards compatibility.
+
+Mentors: [Serge Rey](https://github.com/sjsrey),  [Dani Arribas-Bel](https://github.com/darribas)
 
 
 ### Other
