@@ -113,7 +113,7 @@ https://github.com/pysal/pysal/wiki/pysal3). This project would be perfect for a
 
 Difficulty level: **intermediate**
 
-Mentors: [Serge Rey](https://github.com/sjsrey),  [Dani Arribas-Bel](https://github.com/darribas), [Wei Kang](https://github.com/9009)
+Mentors: [Serge Rey](https://github.com/sjsrey),  [Dani Arribas-Bel](https://github.com/darribas), [Wei Kang](https://github.com/weikang9009)
 
 
 ### Other
