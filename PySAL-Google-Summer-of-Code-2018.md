@@ -81,10 +81,11 @@ Specific activities for the viz project include:
 - Refinement and extension of the matplotlib interface (e.g. legends, [views for analytics](https://github.com/pysal/pysal/wiki/PySAL-Visualization-Project#common-views), regression object plots)
 - Development of interactive visualizations in jupyter
 - Exploration of potential interfaces for alternative packages (e.g., Bokeh, folium, D3)
+- Exploration of collaboration with [geopandas](https://github.com/geopandas)
 
 Difficulty level: **intermediate**
 
-Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Levi John Wolf](https://github.com/ljwolf),[Taylor Oshan](https://github.com/tayloroshan)
+Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Serge Rey](https://github.com/sjsrey)
 
 ### Bayesian Spatial Models
 
