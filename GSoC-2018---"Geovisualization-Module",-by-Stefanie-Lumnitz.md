@@ -1,6 +1,3 @@
-This template is available with more examples/explanation at
-http://python-gsoc.org/studenttemplate.html
-
 # Sub-org name
 Sub-organization: PySAL
 
