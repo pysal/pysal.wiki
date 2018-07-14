@@ -9,7 +9,7 @@
 
 ## Development Threads
 - [PySAL Enhancement Proposals](https://github.com/pysal/pysal/wiki/PySAL-Enhancement-Proposals)
-- [Weights Abstraction](https://github.com/pysal/pysal/wiki/AbstractionWeights)
+- <s>[Weights Abstraction](https://github.com/pysal/pysal/wiki/AbstractionWeights)</s>
 - [Point Pattern Module](https://github.com/sjsrey/pysal/tree/points_contrib/pysal/contrib/points)
 - [PySAL Vizualization](https://github.com/pysal/pysal/wiki/PySAL-Visualization-Project)
 - <s>[Google Summer of Code 2016 Projects](https://github.com/pysal/pysal/wiki/pysalgsoc16)</s>
