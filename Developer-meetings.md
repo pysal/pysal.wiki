@@ -1,3 +1,5 @@
+# 2018-08-03
+[Notes](https://hackmd.io/uTHURhfCTNm_BHg6-uSbWA?both)
 # 2017-02-23
 
 [Notes](https://drive.google.com/open?id=1t0dkMlCR01NPTxhEgb8AyVBWN3wGapxMfYWYtiBN08s)
