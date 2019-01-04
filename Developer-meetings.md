@@ -1,3 +1,24 @@
+# 2019-03-01
+[Notes](https://hackmd.io/7HBmvp4-TX2lgHWYoH1QPA?both)
+
+# 2019-02-01
+[Notes](https://hackmd.io/-YBZEY4PRSG6-2Fq6JHNuQ?both)
+
+# 2019-01-04
+[Notes](https://hackmd.io/_wpIdQYGR4OC27gltB_R-g?both)
+
+# 2018-12-07
+[Notes](https://hackmd.io/TfVQhQRbRnqu-STwNatY2w?both)
+
+# 2018-11-02
+[Notes](https://hackmd.io/NeK95aR5SI-2Q19tIZYhJw?both)
+
+# 2018-10-05
+[Notes](https://hackmd.io/t7dyTY20TSuESHfGkHjneQ?both)
+
+# 2018-09-07
+[Notes](https://hackmd.io/fgbPA0CZQz6BpCoqAdvdlQ?both)
+
 # 2018-08-03
 [Notes](https://hackmd.io/uTHURhfCTNm_BHg6-uSbWA?both)
 # 2017-02-23
