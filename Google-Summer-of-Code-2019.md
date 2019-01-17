@@ -37,7 +37,7 @@ participation. Google also provides guidelines to
 as part of their
 [GSoC Student Guide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/).
 It is a good idea to start on your proposal early, post a draft to the
-[pysal-dev mailing list](https://groups.google.com/forum/#!forum/pysal-dev)
+[pysal chat room](https://gitter.im/pysal/pysal)
 and iterate based on the feedback you receive. This will not only improve
 the quality of your proposal, but also help you find a suitable mentor.
 
