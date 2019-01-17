@@ -105,8 +105,10 @@ Related Readings:
 - LeSage, J. and R.K. Pace. 2010. *Introduction to Spatial Econometrics*
 
 Related Viewings:
-- Anselin, Luc. [Spatial Data Science](https://www.youtube.com/playlist?list=PLzREt6r1Nenlu-MBaxCRL2KZNk62n7o1g). 
-- Van den Bossche, Joris, Dani Arribas-Bel, Sergio Rey, and Levi Wolf. [Spatial Data Science](https://youtu.be/kJXUUO5M4ok)
+- Van den Bossche, Joris, Dani Arribas-Bel, Sergio Rey, and Levi Wolf. [Introduction to Geospatial Data Analysis and with Python](https://youtu.be/kJXUUO5M4ok)
+- Anselin, Luc. [Spatial Data Science](https://www.youtube.com/playlist?list=PLzREt6r1Nenlu-
+MBaxCRL2KZNk62n7o1g). 
+
 
 Difficulty Level: **intermediate**
 
