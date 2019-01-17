@@ -1,8 +1,8 @@
-# Google Summer of Code 2018
+# Google Summer of Code 2019
 
 
 [PySAL](https://github.com/pysal/pysal) is inviting students to join in PySAL's development by applying for
-[Google Summer of Code 2018](https://developers.google.com/open-source/gsoc/).
+[Google Summer of Code 2019](https://developers.google.com/open-source/gsoc/).
 This is the third year PySAL will be seeking to participate, and we hope
 to again work under the umbrella of the
 [Python Software Foundation](http://python-gsoc.org/) (PSF).
@@ -105,9 +105,8 @@ Related Readings:
 - LeSage, J. and R.K. Pace. 2010. *Introduction to Spatial Econometrics*
 
 Related Viewings:
-- Van den Bossche, Joris, Dani Arribas-Bel, Sergio Rey, and Levi Wolf. [Introduction to Geospatial Data Analysis and with Python](https://youtu.be/kJXUUO5M4ok)
-- Anselin, Luc. [Spatial Data Science](https://www.youtube.com/playlist?list=PLzREt6r1Nenlu-
-MBaxCRL2KZNk62n7o1g). 
+- Van den Bossche, Joris, Dani Arribas-Bel, Sergio Rey, and Levi Wolf. [Introduction to Geospatial Data Analysis with Python](https://youtu.be/kJXUUO5M4ok)
+- Anselin, Luc. [Spatial Data Science](https://www.youtube.com/playlist?list=PLzREt6r1Nenlu-MBaxCRL2KZNk62n7o1g). 
 
 
 Difficulty Level: **intermediate**
