@@ -96,7 +96,7 @@ To help the Bayesian computation community in Python and the spatial analysis co
 To make these estimation techniques efficient, we anticipate interested candidates possibly needing familiarity with sparse matrix techniques & libraries in python, namely `tensorflow.sparse` and `scipy.sparse`. This module may be rolled together with with the new multilevel model estimators in [`spvcm`](https://github.com/pysal/spvcm) or local model estimators in [`mgwr`](https://github.com/pysal/mgwr). Together, this would include any custom classes, distributions, or utilities required to state & estimate models efficiently in either PyMC3 or Stan, as well as examples demonstrating how to do so. 
 
 Skills:
-- Familiarity with Theano, Numpy, Stan, and PyMC3
+- Familiarity with Tensorflow, Numpy, Stan, and PyMC3
 - Background or familiarity with econometric methods and techniques
 - Basic understanding of Bayesian statistics, particularly Bayesian linear models or Gaussian process models 
 
