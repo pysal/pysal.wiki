@@ -3,7 +3,7 @@
 
 [PySAL](https://github.com/pysal/pysal) is inviting students to join in PySAL's development by applying for
 [Google Summer of Code 2019](https://developers.google.com/open-source/gsoc/).
-This is the third year PySAL will be seeking to participate, and we hope
+This is the fourth year PySAL will be seeking to participate, and we hope
 to again work under the umbrella of the
 [Python Software Foundation](http://python-gsoc.org/) (PSF).
 
