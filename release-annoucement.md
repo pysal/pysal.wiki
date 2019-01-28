@@ -34,7 +34,7 @@ This release represents over 15 months of hard work on PySAL. It brings major tr
 
 <a name="major-changes"></a>
 ## Major Changes
-This release, we've had a ton of activity in PySAL, much of it has  been conducted in our *subpackages*, the independently-released components of our library. Because it is too onerous to list all the changes to the API here, please consult the [Migrating to PySAL 2.0](http://pysal.org/about.html#migrating-to-pysal-2-0) page for a detailed discussion of all reorganization-related changes. This document will focus *only* on improvements to functionality, enhancements, and additional modules added to `2.0`, over and above the last stable release of the `1.0` series, PySAL `1.14.4`. 
+This release, we've had a ton of activity in PySAL, much of which has been conducted in our *subpackages*, the independently-released components of our library. Because it is too onerous to list all the changes to the API here, please consult the [Migrating to PySAL 2.0](http://pysal.org/about.html#migrating-to-pysal-2-0) page for a detailed discussion of all reorganization-related changes. This document will focus *only* on improvements to functionality, enhancements, and additional modules added to `2.0`, over and above the last stable release of the `1.0` series, PySAL `1.14.4`. 
 
 
 <a name="entirely-new-packages"></a>
