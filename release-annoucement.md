@@ -1,7 +1,7 @@
 # Release Notes for PySAL 2.0
 
 
-This release represents over 15 months of hard work on PySAL. It brings major transitions in the project together with many new enhancements, improved documentation, along with many bug fixes and optimizations.
+This release represents over 15 months of hard work on PySAL. It brings major transitions in the project together with many new enhancements, improved documentation, and many bug fixes and optimizations.
 
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-generate-toc again -->
 **Table of Contents**
