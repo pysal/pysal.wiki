@@ -56,7 +56,7 @@ For starters, we've added some entirely-new subpackages to this release candidat
 ### Significant Enhancements to Existing Packages
 
 We've also had a ton of activity adding new features in our *submodules*:
-- [alpha shapes](), a generalization of convex hulls to allow for non-convex hulls
+- [alpha shapes](https://github.com/pysal/libpysal/blob/master/libpysal/cg/alpha_shapes.py), a fast implementation (numba-enabled) of the [original algorithm](https://ieeexplore.ieee.org/document/1056714) generalizing convex hulls to allow for non-convex hulls
 - [Contiguity weights from voronoi tesselations/delaunay triangulation graphs]() for point patterns
 - [Fuzzy contiguity weights](), for polygonal data where planarity is not strictly enforced (provided in part by [`geopandas`](https://github.com/geopandas/geopandas))
 - A family of spatially explicit indicators of mobility association including the [inter- and intra-regional indicators](https://github.com/pysal/giddy/blob/master/giddy/rank.py#L798) as well as the [local indicators](https://github.com/pysal/giddy/blob/master/giddy/rank.py#L493). The inter- and intra-regional indicators provide a meso-level view on the exchange mobility pattern, shedding light on specific regions hosting frequent rank exchanges while the local indicators examine the concordance relationship between a focal spatial unit and its neighbors for revealing the role of space in shaping the exchange mobility pattern over time.
