@@ -57,14 +57,14 @@ For starters, we've added some entirely-new subpackages to this release candidat
 
 We've also had a ton of activity adding new features in our *submodules*:
 - [alpha shapes](https://github.com/pysal/libpysal/blob/master/libpysal/cg/alpha_shapes.py), a fast implementation (numba-enabled) of the [original algorithm](https://ieeexplore.ieee.org/document/1056714) generalizing convex hulls to allow for non-convex hulls
-- [Contiguity weights from voronoi tesselations/delaunay triangulation graphs]() for point patterns
-- [Fuzzy contiguity weights](), for polygonal data where planarity is not strictly enforced (provided in part by [`geopandas`](https://github.com/geopandas/geopandas))
+- [Contiguity weights from voronoi tesselations/delaunay triangulation graphs](https://github.com/pysal/libpysal/blob/master/libpysal/weights/contiguity.py#L318) for point patterns
+- [Fuzzy contiguity weights](https://github.com/pysal/libpysal/blob/master/libpysal/weights/util.py#L1328), for polygonal data where planarity is not strictly enforced (provided in part by [`geopandas`](https://github.com/geopandas/geopandas))
 - A family of spatially explicit indicators of mobility association including the [inter- and intra-regional indicators](https://github.com/pysal/giddy/blob/master/giddy/rank.py#L798) as well as the [local indicators](https://github.com/pysal/giddy/blob/master/giddy/rank.py#L493). The inter- and intra-regional indicators provide a meso-level view on the exchange mobility pattern, shedding light on specific regions hosting frequent rank exchanges while the local indicators examine the concordance relationship between a focal spatial unit and its neighbors for revealing the role of space in shaping the exchange mobility pattern over time.
 - [Categorical Spatial Markov](https://github.com/pysal/giddy/blob/master/giddy/markov.py#L200), a generalization of the Spatial_Markov class previously implemented to interrogate the role of space in shaping regional income distribution dynamics to incorporate direct variables. Here, the [categorical spatial lag](https://github.com/pysal/libpysal/blob/master/libpysal/weights/spatial_lag.py#L90) is adopted for formalizing the neighborhood.
-- [Connected Components checks]() for our spatial graph matrices
-- [Pandas Adjacency list constructors]() and [NetworkX adapters]() for PySAL graph objects
+- [Connected Components checks](connected) for our spatial graph matrices
+- [Pandas Adjacency list constructors](https://github.com/pysal/libpysal/blob/2843eeaaff4efa0b1816077d9e76d15ccbd81929/libpysal/weights/weights.py#L200) and [NetworkX adapters](https://github.com/pysal/libpysal/blob/2843eeaaff4efa0b1816077d9e76d15ccbd81929/libpysal/weights/weights.py#L265) for PySAL graph objects
 - [Attach islands](https://github.com/pysal/libpysal/blob/master/libpysal/weights/util.py#L1280), tooling to merge isolated observations into existing spatial graphs
-- [Construct Contiguity graphs from linestrings](), allowing for easy and fast access to road network data in PySAL
+- [Construct Contiguity graphs from linestrings](https://github.com/pysal/libpysal/blob/ea2d44da797659904000e20ddbb0f3d52efd1ad2/libpysal/weights/tests/test_contiguity.py#L110), allowing for easy and fast access to road network data in PySAL
 
 
 
