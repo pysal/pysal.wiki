@@ -111,7 +111,7 @@ Related Viewings:
 
 Difficulty Level: **intermediate**
 
-Mentors: [Levi John Wolf](https://github.com/ljwolf), [Serge Rey](https://github.com/sjsrey)
+Mentors: [Levi John Wolf](https://github.com/ljwolf), [Serge Rey](https://github.com/sjsrey), [Wei Kang](https://github.com/weikang9009)
 
 
 
