@@ -1,3 +1,6 @@
+# 2019-05-03
+[Notes](https://hackmd.io/AwCIXkG8RoW4anRLruoFNA?both)
+
 # 2019-04-05
 [Notes](https://hackmd.io/Y5xLX7bJT9KWgcN3J8jEBg?both)
 
