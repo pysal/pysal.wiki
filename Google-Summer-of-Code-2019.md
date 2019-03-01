@@ -85,7 +85,7 @@ Specific activities for the viz project include:
 
 Difficulty level: **intermediate**
 
-Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Serge Rey](https://github.com/sjsrey), [Joris Van den Bossche](https://jorisvandenbossche.github.io/)
+Mentors: [Dani Arribas-Bel](https://github.com/darribas), [Serge Rey](https://github.com/sjsrey), [Joris Van den Bossche](https://jorisvandenbossche.github.io/), [James Gaboardi](https://github.com/jGaboardi)
 
 ### Bayesian Spatial Models
 
