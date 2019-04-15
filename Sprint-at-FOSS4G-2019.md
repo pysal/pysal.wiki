@@ -8,7 +8,7 @@
 
 # esda
 
-- [ ] local statistics: add a function of adjusting for multiple testing by controlling for the false discovery rate (FDR)
+- [x] [local statistics: add a function of adjusting for multiple testing by controlling for the false discovery rate (FDR)](https://github.com/pysal/esda/pull/52)
 
 # giddy
 
