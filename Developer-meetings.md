@@ -1,5 +1,11 @@
+# 2019-09-06
+[Notes](https://hackmd.io/CTUWbJgxQjWvgy9xcw0Eog?both)
+
+# 2019-08-02
+[Notes](https://hackmd.io/Kp6Mr5HlTieLikgkzXlgyg?both)
+
 # 2019-07-05
-[Notes](https://hackmd.io/xz83s3giQyiTdrCJdevP0g)
+[Notes](https://hackmd.io/xz83s3giQyiTdrCJdevP0g?both)
 
 # 2019-06-07
 [Notes](https://hackmd.io/alFqxm-QT9WRP6Ok46GavA?both)
