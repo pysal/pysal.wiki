@@ -1,3 +1,30 @@
+### Entirely New Packages
+This release we have added the following new package(s) to the PySAL stack:
+
+- `segregation`. **Segregation Analytics with PySAL**.
+
+This is an extensive package that deals with segregation measurements with several frameworks ranging from inference, decomposition, street network based measures and a multiscalar segregation profiles on urban street networks. With a consistent and well defined api following the pep8 standards, users of `segregation` (v1.1.0) can:
+
+Calculate over 40 segregation measures from simple to state-of-the art, including:
+
+- [aspatial segregation indices](https://github.com/pysal/segregation/blob/master/notebooks/aspatial_examples.ipynb)
+- spatial segregation indices
+  - [using spatial weights matrices, euclidian distances, or topological relationships](https://github.com/pysal/segregation/blob/master/notebooks/spatial_examples.ipynb)
+  - [using street network distances](https://github.com/pysal/segregation/blob/master/notebooks/network_measures.ipynb)
+  - [using multiscalar definitions](https://github.com/pysal/segregation/blob/master/notebooks/multiscalar_segregation_profiles.ipynb)
+- [local segregation indices](https://github.com/pysal/segregation/blob/master/notebooks/local_measures_example.ipynb)
+
+Test whether segregation estimates are statistically significant:
+
+- [single value inference](https://github.com/pysal/segregation/blob/master/notebooks/inference_wrappers_example.ipynb)
+- [comparative inference](https://github.com/pysal/segregation/blob/master/notebooks/inference_wrappers_example.ipynb)
+
+[Decompose](https://github.com/pysal/segregation/blob/master/notebooks/decomposition_wrapper_example.ipynb)
+segregation comparisons into
+
+- differences arising from spatial structure 
+- differences arising from demographic structure  
+
 Overall, there were 992 commits that closed 261 issues, together with 173 pull requests since our last release on 2019-01-30.
 
 
