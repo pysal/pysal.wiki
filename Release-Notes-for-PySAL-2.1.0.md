@@ -311,9 +311,7 @@ Overall, there were 992 commits that closed 261 issues, together with 173 pull r
 
 <a name="spreg"></a>
 ### spreg
-* GM_Lag throws Singular Matrix error with high-dimension design matrix [(#23)](https://github.com/pysal/spreg/issues/23)
 * MAINT: Fix for upcoming bump in scipy [(#21)](https://github.com/pysal/spreg/pull/21)
-* xxxx [(#22)](https://github.com/pysal/spreg/pull/22)
 
 
 <a name="spglm"></a>
