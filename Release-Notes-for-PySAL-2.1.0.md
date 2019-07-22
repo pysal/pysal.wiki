@@ -1,3 +1,6 @@
+## Major Changes
+
+
 ### Entirely New Packages
 This release we have added the following new package(s) to the PySAL stack:
 
@@ -26,7 +29,9 @@ segregation comparisons into
 - differences arising from demographic structure  
 
 
+### Significant Enhancements to Existing Packages
 
+* Addition of two rank-based Markov methods to [pysal/giddy](https://github.com/pysal/giddy): Full Rank Markov and Geographic Rank Markov, both of which avoid the potentially arbitrary selection of the discretization scheme when a discrete Markov chain is applied to continuous variables (e.g. incomes). An example notebook applying these two methods to reveal interesting spatiotemporal patterns of income distribution dynamics in the United States 1929-2009 is given [here](https://github.com/pysal/giddy/blob/master/notebooks/Rank_Markov.ipynb).
 
 <a name="changes-by-package"></a>
 ## Changes by Package
