@@ -7,7 +7,7 @@ This release we have added the following new package(s) to the PySAL stack:
 
 - `segregation`. **Segregation Analytics with PySAL**.
 
-This is an extensive package that deals with segregation measurements with several frameworks ranging from inference, decomposition, street network based measures and a multiscalar segregation profiles on urban street networks. With a consistent and well defined api following the pep8 standards, users of `segregation` (v1.1.0) can:
+This is an extensive package that deals with segregation measurements with several frameworks ranging from inference, decomposition, street network based measures and a multiscalar segregation profiles on urban street networks. With a consistent and well defined api following the pep8 standards, users of `segregation` (v1.1.1) can:
 
 Calculate over 40 segregation measures from simple to state-of-the art, including:
 
