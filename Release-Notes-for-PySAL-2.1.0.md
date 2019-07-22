@@ -25,12 +25,13 @@ segregation comparisons into
 - differences arising from spatial structure 
 - differences arising from demographic structure  
 
-Overall, there were 992 commits that closed 261 issues, together with 173 pull requests since our last release on 2019-01-30.
+
 
 
 <a name="changes-by-package"></a>
 ## Changes by Package
 
+Overall, there were 992 commits that closed 261 issues, together with 173 pull requests since our last release on 2019-01-30.
 
 <a name="libpysal"></a>
 ### libpysal
