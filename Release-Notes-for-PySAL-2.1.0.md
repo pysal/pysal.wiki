@@ -1,6 +1,6 @@
 ## Major Changes
 
-From this version, PySAL supports python 3.6 and 3.7 only. Please make sure that you are operating in a python 3 environment.
+From this version, PySAL supports python 3 only and is tested on Python 3.6 and 3.7. Please make sure that you are operating in a python 3 environment.
 
 ### Entirely New Packages
 This release we have added the following new package(s) to the PySAL stack:
