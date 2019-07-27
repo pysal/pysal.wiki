@@ -1,6 +1,8 @@
-## Major Changes
+PySAL 2.1.0 represents 6 months of enhancements, bug-fixes, widening of test coverage, and improved documentation. All users are encouraged to upgrade to this version as there are numerous optimizations as well as new features (see below) that have been implemented.
 
-From this version, PySAL supports python 3 only and is tested on Python 3.6 and 3.7. Please make sure that you are operating in a python 3 environment.
+From this version forward, PySAL supports Python 3 only and is tested on Python 3.6 and 3.7. Please make sure that you are operating in a Python 3 environment.
+
+## Major Highlights of PySAL 2.1.0
 
 ### Entirely New Packages
 This release we have added the following new package(s) to the PySAL stack:
