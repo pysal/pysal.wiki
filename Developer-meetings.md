@@ -1,7 +1,8 @@
-# 2020-01-03
-# 2020-01-03
-# 2020-01-03
-# 2020-01-03
+# 2020-03-06
+[Notes](https://hackmd.io/i9HAnFcVQCWStkr58lZP8Q?both)
+
+# 2020-02-07
+[Notes](https://hackmd.io/NXcgMbMNTVep8Zw6rmouBg?both)
 
 # 2020-01-03
 [Notes](https://hackmd.io/-XAKek-dQ7W-KC2tOFsWuA?both)
