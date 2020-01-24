@@ -48,8 +48,6 @@ interest in the subject area and involved technologies will be helpful!
 
 # GSOC brainstorming
 
-## raster awareness for pysal [Dani, Serge, Levi, ...]
-
 ## Raster awareness in PySAL
 
 Throughout PySAL, much of the current functionality implemented is, in
@@ -127,7 +125,7 @@ The goal of this project is to extend the functionality in pysal.spreg with data
 ### Mentors: Pedro Amaral, Luc Anselin, Sergio Rey
 
 
-## spatial gaussian process models [Levi]
+## spatial gaussian process models
 Gaussian processes are becoming a critical part of machine learning. These models have fundamental utility in geographical applications because they allow us to model the effects of interactions between places. Spatial Gaussian processes are two-dimensional extension of the classic [one-dimensional Gaussian Process](https://scikit-learn.org/stable/auto_examples/gaussian_process/plot_gpr_noisy_targets.html#sphx-glr-auto-examples-gaussian-process-plot-gpr-noisy-targets-py). This project could include implementations of Kriging/co-Kriging or Bayesian Gaussian Process regression like [Gelfand et al (2003)](https://www.tandfonline.com/doi/abs/10.1198/016214503000170) in Python tools. This project encourages students to examine the implementation and exploration of Gaussian Processes for spatial data using [Scikit-Learn](https://scikit-learn.org/stable/modules/gaussian_process.html), [GPy](https://sheffieldml.github.io/GPy/), or [PyMC3](https://docs.pymc.io/Gaussian_Processes.html). 
 
 ### Related Reading
