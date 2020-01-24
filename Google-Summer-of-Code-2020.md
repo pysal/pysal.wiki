@@ -50,11 +50,62 @@ interest in the subject area and involved technologies will be helpful!
 
 ## raster awareness for pysal [Dani, Serge, Levi, ...]
 
-- weights & API compatibility to treat rasters as first class citizens
+## Raster awareness in PySAL
 
-- optimization of the raster case, in that there’s a simpler graph required for the regular graph
+Throughout PySAL, much of the current functionality implemented is, in
+principle, suitable for both vector and raster data. Examples of this 
+include global and local statistics in `esda` like the Moran's I, (Spatial) 
+Markov chains in `giddy`, or inequality and segregation measures in their
+respective packages. Although PySAL methods abstract from
+data sources, the library is currently designed to make workflows based on
+vector much smoother than those on raster. However, applications of these methods that rely on raster rather
+than vector data will likely appear more and more as new sources for data that
+traditionally have been generated in vector format are being released in raster 
+(e.g. population data in the [GHSL](https://ghsl.jrc.ec.europa.eu/), or
+demographic statistics from the [WorldPop
+project](https://www.worldpop.org/)).
 
-- fragstats equivalent for ESDA?
+This project will develop a thin layer that interfaces functionality in PySAL
+with data provided in raster format. At their core, most methods in PySAL
+require an array-like data structure (e.g. one/two-dimensional 
+`numpy.ndarray`, `pandas.Series`/`pandas.DataFrame`) and a spatial weights
+matrix expressed in the the `pysal.lib.weights.W` form. An interface to raster
+data will provide functionality to seamlessly build these objects from
+rasters. Raster access will be offloaded to `rasterio`, but the project will
+cover the steps required to transform the data structures provided by
+`rasterio` into those that PySAL expects. This includes, for example: identify
+missing values in the raster and eliminate them from the computation of
+spatial weights matrix, reshaping and alignment of raster data with spatial
+weights matrix, or processing of outputs from pysal to write them out using
+`rasterio`. Once these steps have been accomplished, the project could also
+identify areas in the analytical libraries of interest (e.g. `esda`, `giddy`)
+that could be optimised to scale them to the size raster datasets usually
+feature.
+
+### Skills
+
+- Experience in dealing with raster data (e.g. GeoTIFF), ideally in python
+  (through `rasterio`)
+- Familiarity with PySAL main data structures
+- General familiarity with `pandas` and `geopandas` data structures
+  (e.g. `Geo/DataFrames`, `Geo/Series`), and data manipulation operations
+  available in `pandas`
+
+### Related Readings
+
+- Documentation for [`esda`](https://esda.readthedocs.io/en/latest/), 
+  [`giddy`](https://giddy.readthedocs.io/en/latest/), 
+  [`inequality`](https://inequality.readthedocs.io/en/latest/),
+  [`segregation`](https://github.com/pysal/segregation)
+- Documentation for [`rasterio`](https://rasterio.readthedocs.io/en/latest/)
+
+### Difficulty Level: `low`/`intermediate`
+
+### Mentors
+
+- [Dani Arribas-Bel](https://github.com/darribas)
+- [Serge Rey](https://github.com/sjsrey)
+- [Levi Wolf](https://github.com/ljwolf)
 
 ## Panel Data Spatial Econometrics
 
