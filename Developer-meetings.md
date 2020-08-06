@@ -1,3 +1,15 @@
+# 2020-12-04
+[Notes](https://hackmd.io/JBfyjk8MRXKByIAcnjDjBw?both)
+
+# 2020-11-06
+[Notes](https://hackmd.io/iH8Gd76_Q9KuZeQTSYlqIA?both)
+
+# 2020-10-02
+[Notes](https://hackmd.io/aosZIot9SZCiuHhWQr7fWg?both)
+
+# 2020-09-04
+[Notes](https://hackmd.io/lCzJ2zgvTAmjCE6q6Xve3A?both)
+
 # 2020-08-07
 [Notes](https://hackmd.io/u33gp41YTAu2cSGF5ST5wA?both)
 
