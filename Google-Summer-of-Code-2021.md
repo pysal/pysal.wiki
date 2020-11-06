@@ -210,13 +210,15 @@ Mentoring Organizations, such as [Julia](http://julialang.org) and
 - May 13 18:00 UTC 	Student Project selections due from Org Admins
 - May 17 18:00 UTC 	Accepted student projects announced
 
-**Community Bonding Period** 	
+**Community Bonding Period**
+ 	
 Students get to know mentors, read documentation, get up to speed to begin working on their projects
 - June 7 	Coding officially begins!
 - July 12 18:00 UTC 	Mentors and students can begin submitting Phase 1 evaluations
 - July 16 18:00 UTC 	Phase 1 Evaluation deadline
 
-**Work Period** 	
+**Work Period**
+ 	
 Students work on their project with guidance from Mentors
 - August 16 - 23 18:00 UTC 	Final week: Students submit their final work product and their final mentor evaluation
 - August 23 - 30 18:00 UTC 	Mentors submit final student evaluations
