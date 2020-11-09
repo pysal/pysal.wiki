@@ -1,3 +1,9 @@
+# 2021-02-05
+[Notes](https://hackmd.io/wvl8UXaKSeiFq-JCjBNPwA?both)
+
+# 2021-01-01(08?)
+[Notes](https://hackmd.io/ngyLh_kcSFSTqOi2sLtzlQ?both)
+
 # 2020-12-04
 [Notes](https://hackmd.io/JBfyjk8MRXKByIAcnjDjBw?both)
 
