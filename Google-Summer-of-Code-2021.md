@@ -140,21 +140,25 @@ Gaussian processes are becoming a critical part of machine learning. These model
 ### Mentors
 - [Levi John Wolf](https://github.com/ljwolf)
 
-## ESDA enhancement ([esda#61](https://github.com/pysal/esda/issues/61))
+## [ESDA enhancements](https://github.com/pysal/esda/issues/61) and/or [segregation statistic enhancements](https://github.com/pysal/segregation/issues/142)
 
-- local join counts
+Exploratory Spatial Data Analysis (ESDA) is one of the most important aspects of understand spatial data. There have been a range of statistics proposed over the years, with more on the horizon. However, there remains a need to implement these statistics in contemporary programming languages. PySAL is currently looking for a GSoC student that would be interested in implementing statistics like:
 
 - multinomial join counts (i.e. multiclass/color)
-
-- multivariate join count statistics (i.e. more than one binary variate)
 
 - cage statistic criterion for aggregation error
 
 - local gamma
 
-- multivariate geary (d) [ljwolf/multi_c.py](https://gist.github.com/ljwolf/302d6e1a7dbef5b5cdb57f27ee881db5)
+- [Distortion Index](https://github.com/pysal/segregation/issues/142) 
 
-- local indicator of spatial heterogeneity (LOSH, getis & ord?)
+- [Rathelot's Index](https://github.com/pysal/segregation/issues/36)
+
+- Expanding reporting capabilities of existing statistics in the submodule (e.g., Sokal VarI for local Moran, Saddlepoint approximation for local moran, (bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others)
+
+
+### Difficulty Level: dependent on the statistic, anywhere from `easy` to `high`
+
 
 
 ## spopt models [Serge, Levi, ...]
