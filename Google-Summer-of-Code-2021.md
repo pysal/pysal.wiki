@@ -140,7 +140,7 @@ Gaussian processes are becoming a critical part of machine learning. These model
 ### Mentors
 - [Levi John Wolf](https://github.com/ljwolf)
 
-## [ESDA enhancements](https://github.com/pysal/esda/issues/61) and/or [segregation statistic enhancements](https://github.com/pysal/segregation/issues/142)
+## [ESDA enhancements](https://github.com/pysal/esda/issues/61) and/or [segregation statistic enhancements](https://github.com/pysal/segregation/issues/142) (updated for 2021)
 
 Exploratory Spatial Data Analysis (ESDA) is one of the most important aspects of understand spatial data. There have been a range of statistics proposed over the years, with more on the horizon. However, there remains a need to implement these statistics in contemporary programming languages. PySAL is currently looking for a GSoC student that would be interested in implementing statistics like:
 
