@@ -154,7 +154,7 @@ Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in u
 
 - [Rathelot's Index](https://github.com/pysal/segregation/issues/36)
 
-- Expanding reporting capabilities of existing statistics in the submodule (e.g., Sokal VarI for local Moran, Saddlepoint approximation for local moran, (bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others)
+- Expanding reporting capabilities of existing statistics in the submodule (e.g., Sokal VarI for local Moran, Saddlepoint approximation for local moran, [bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others)
 
 
 ### Difficulty Level: dependent on the statistic, anywhere from `easy` to `high`
