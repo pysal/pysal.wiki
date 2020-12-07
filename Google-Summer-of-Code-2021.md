@@ -33,9 +33,9 @@ the quality of your proposal, but also help you find a suitable mentor.
 
 # Project Ideas
 
-❗ ⚠️ **These need to be downsized in order to acommodate the changes to the GSOC program** ⚠️ ❗  
+❗ ⚠️ **These need to be downsized in order to accommodate the changes to the GSOC program** ⚠️ ❗  
 
-Below are a listing of possible projects that students might consider.
+Below is a listing of possible projects that students might consider.
 We also encourage students to propose their own projects, though several
 of the following topics are relatively high on our priority list.
 Our priority list is flexible, and it is important that the topic
@@ -65,7 +65,7 @@ This project will develop a thin layer that interfaces functionality in PySAL
 with data provided in raster format. At their core, most methods in PySAL
 require an array-like data structure (e.g. one/two-dimensional 
 `numpy.ndarray`, `pandas.Series`/`pandas.DataFrame`) and a spatial weights
-matrix expressed in the the `pysal.lib.weights.W` form. An interface to raster
+matrix expressed in the `pysal.lib.weights.W` form. An interface to raster
 data will provide functionality to seamlessly build these objects from
 rasters. Raster access will be offloaded to `rasterio`, but the project will
 cover the steps required to transform the data structures provided by
@@ -160,10 +160,23 @@ Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in u
 ### Difficulty Level: dependent on the statistic, anywhere from `easy` to `high`
 
 
-
-## spopt models [Serge, Levi, ...]
-
 - [facility location models](https://onlinelibrary.wiley.com/doi/book/10.1002/9780470432761) 
+
+## Open Source Facility Location Modeling (spopt) Development 
+Facility location modeling is critically important for both public- and private-sector application, planning, and decision-making contexts. 
+
+### Related Reading
+- [Open-Source Approaches for Location Coverage Modelling](https://link.springer.com/chapter/10.1007/978-3-030-58232-6_7)
+
+### Skills
+- interest in facility location modeling and spatial optimization
+- knowledge and experience with facility location modeling theories and optimization solvers are preferred
+
+### Difficulty Level: intermediate
+
+### Mentors
+- [Levi John Wolf](https://github.com/ljwolf)
+- [Qunshan Zhao](https://github.com/qszhao)
 
 ## Point pattern analysis extension
 
