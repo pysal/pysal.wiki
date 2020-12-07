@@ -159,9 +159,6 @@ Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in u
 
 ### Difficulty Level: dependent on the statistic, anywhere from `easy` to `high`
 
-
-- [facility location models](https://onlinelibrary.wiley.com/doi/book/10.1002/9780470432761) 
-
 ## Open Source Facility Location Modeling (spopt) Development 
 Facility location modeling is critically important for both public- and private-sector application, planning, and decision-making contexts. Currently, most of the facility location modeling has been implemented by commercial software such as the Location-Allocation tool in ArcGIS Network Analyst. There are a few limitations to this widely used tool. First, it can only deal with network distance rather than other types of distance measures. Further, heuristic methods have been used to solve the optimization problems and the solution quality cannot be guaranteed. Some of the open-source tools have been developed in both Python and R on this topic such as [PySpatialOpt](https://github.com/apulverizer/pyspatialopt) and [Maxcovr](https://github.com/njtierney/maxcovr). However, the comprehensive development of an open-source facility location modeling toolset is needed to reduce the barrier to implement facility location modeling in the future. 
 
@@ -169,6 +166,7 @@ PySAL is currently looking for a GSoC student that would be interested in implem
 
 - LSCP/MCLP/BCLP (coverage models)
 - p-Median/p-Center (location-allocation models)
+- p-Dispersion (dispersion model)
 - implement model components such as facility capacity, demand unit shape, demand weight, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) and optimization packages([PULP](https://github.com/coin-or/pulp)).
 
 ### Related Reading
