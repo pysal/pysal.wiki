@@ -123,23 +123,6 @@ The goal of this project is to extend the functionality in pysal.spreg with data
 ### Mentors: Pedro Amaral, Luc Anselin, Sergio Rey
 
 
-## spatial gaussian process models
-Gaussian processes are becoming a critical part of machine learning. These models have fundamental utility in geographical applications because they allow us to model the effects of interactions between places. Spatial Gaussian processes are two-dimensional extension of the classic [one-dimensional Gaussian Process](https://scikit-learn.org/stable/auto_examples/gaussian_process/plot_gpr_noisy_targets.html#sphx-glr-auto-examples-gaussian-process-plot-gpr-noisy-targets-py). This project could include implementations of Kriging/co-Kriging or Bayesian Gaussian Process regression like [Gelfand et al (2003)](https://www.tandfonline.com/doi/abs/10.1198/016214503000170) in Python tools. This project encourages students to examine the implementation and exploration of Gaussian Processes for spatial data using [Scikit-Learn](https://scikit-learn.org/stable/modules/gaussian_process.html), [GPy](https://sheffieldml.github.io/GPy/), or [PyMC3](https://docs.pymc.io/Gaussian_Processes.html). 
-
-### Related Reading
-- [Introductory example from `sklearn`](https://scikit-learn.org/stable/auto_examples/gaussian_process/plot_gpr_noisy_targets.html#sphx-glr-auto-examples-gaussian-process-plot-gpr-noisy-targets-py)
-- [Gaussian Processes for Machine Learning](http://www.gaussianprocess.org/gpml/chapters/RW.pdf)
-- [MacKay's *Introduction to Gaussian Processes*](https://www.ics.uci.edu/~welling/teaching/KernelsICS273B/gpB.pdf)
-
-### Skills
-- interest in spatial statistics and machine learning
-- experience with PyMC3, GPy, or Sklearn preferred
-
-### Difficulty Level: `high`
-
-### Mentors
-- [Levi John Wolf](https://github.com/ljwolf)
-
 ## [ESDA enhancements](https://github.com/pysal/esda/issues/61) and/or [segregation statistic enhancements](https://github.com/pysal/segregation/issues/142) (updated for 2021)
 
 Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in understanding spatial data. There have been a range of statistics proposed over the years, with more on the horizon. However, there remains a need to implement these statistics in contemporary programming languages. PySAL is currently looking for a GSoC student that would be interested in implementing statistics like:
