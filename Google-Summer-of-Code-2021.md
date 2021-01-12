@@ -171,7 +171,7 @@ PySAL is currently looking for a GSoC student that would be interested in implem
 
 ## Point pattern analysis extension
 
-Point pattern analysis is a fundamental  discipline to GIS and spatial statistics. It is the study of the spatial arrangement of points in space. [PySAL/pointpats](https://pointpats.readthedocs.io/en/latest/) was developed to accommodate the need for high-level, easy to use functionality for statistical analysis of planar point patterns in Python. 
+Point pattern analysis is a fundamental discipline to GIS and spatial statistics. It is the study of the spatial arrangement of points in space. [PySAL/pointpats](https://pointpats.readthedocs.io/en/latest/) was developed to accommodate the need for high-level, easy to use functionality for statistical analysis of planar point patterns in Python. 
 
 The goal of this project is to extend methodologies of existing point pattern analysis in PySAL and pointpats, i.e. through clustering workflows, and implement new functionality to allow for the analysis of the relationship between two or more point patterns, while keeping an eye on analysis performance. This project could include the implementation of functionality to facilitate a workflow for cluster analysis: though reducing point cloud dimensionality, clustering point clouds with existing clustering methodology and hulling identified clusters. Visualisations that allow for the comparison and quick iteration over different clustering methodologies could be developed for [`pysal/splot`](https://splot.readthedocs.io/en/latest/) and exposed in `pysal/pointpats`. Additionally, this project encourages students to examine the implementation and suitability of methodologies for [`comparative or relational analysis`](https://www.seas.upenn.edu/~ese502/NOTEBOOK/Part_I/5_Comparative_Analyses.pdf) between two or more point patterns in Python, i.e. [Wasserstein distance in `Scipy`](https://docs.scipy.org/doc/scipy-1.4.1/reference/generated/scipy.stats.wasserstein_distance.html#scipy.stats.wasserstein_distance).
 
@@ -199,7 +199,7 @@ The goal of this project is to extend methodologies of existing point pattern an
 PySAL is an open source project and as such we invite contributions from any
 interested developer. If you have an idea for an enhancement for PySAL please
 contact one of the [developers](https://github.com/orgs/pysal/people) to
-discuss the possibilities for the project in GSOC20.
+discuss the possibilities for the project in GSOC21.
 
 Some of the above guidelines were 'borrowed' from previously successful GSoC
 Mentoring Organizations, such as [Julia](http://julialang.org) and
