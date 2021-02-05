@@ -113,7 +113,7 @@ PySAL is currently looking for a GSoC student that would be interested in workin
 ### Mentors
 - [Levi John Wolf](https://github.com/ljwolf)
 - [Qunshan Zhao](https://github.com/qszhao)
-- [James Gaboardi](https://github.com/jGaboardi)
+- [James Gaboardi](https://github.com/jGaboardi) see example [in `spaghetti`](https://pysal.org/spaghetti/notebooks/facility-location.html)
 
 ## Point pattern analysis extension
 
