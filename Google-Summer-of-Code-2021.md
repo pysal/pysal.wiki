@@ -61,6 +61,10 @@ Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in u
 
 - [Rathelot's Index](https://github.com/pysal/segregation/issues/36) (`easy`)
 
+- [Distance decay/variogram estimators](https://github.com/pysal/esda/issues/125) (`intermediate`)
+
+- Lee's local spatial pearson statistic and local aspatial pearson/local Tau migration from `giddy`. 
+
 - Expanding reporting capabilities of existing statistics in the submodule (e.g. Saddlepoint approximation for local moran, [bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others) (`easy`)
 
 ### Difficulty Level: dependent on the statistic, anywhere from `easy` to `hard`. 
