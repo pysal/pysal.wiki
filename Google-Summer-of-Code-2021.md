@@ -74,7 +74,7 @@ Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in u
 - Levi Wolf (@ljwolf)
 - Serge Rey (@sjsrey)
 
-## [Interfaces for consistent statistical analysis]
+## Interfaces for consistent statistical analysis
 
 Our packages for exploratory spatial data analysis (ESDA), spatial regression, and map classification are thoroughly-used parts of our library. The APIs for these different packages vary significantly, and can be challenging for new users. Setting out a clear and consistent pattern, such as that defined in [Scikit-Learn](https://scikit-learn.org/stable/developers/develop.html, can make our library easier to compose, use, and extend. Thus, this project would accept students interested in exploring a code covenant for these packages. The code would primarily be *interface*, not *statistical* code, and we would be seeing students to
 1. separate estimation, validity-checking, and diagnostic code from our current clases
