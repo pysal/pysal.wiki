@@ -31,9 +31,7 @@ It is a good idea to start on your proposal early, post a draft to the
 and iterate based on the feedback you receive. This will not only improve
 the quality of your proposal, but also help you find a suitable mentor.
 
-# Project Ideas
-
-❗ ⚠️ **These need to be downsized in order to accommodate the changes to the GSOC program** ⚠️ ❗  
+# Project Ideas 
 
 Below is a listing of possible projects that students might consider.
 We also encourage students to propose their own projects, though several
@@ -46,110 +44,53 @@ prerequisites -- you don't need to be an expert, and there is some scope for
 research and learning within the GSoC period. However, familiarity with and
 interest in the subject area and involved technologies will be helpful!
 
-## Raster awareness in PySAL
 
-Throughout PySAL, much of the current functionality implemented is, in
-principle, suitable for both vector and raster data. Examples of this 
-include global and local statistics in `esda` like the Moran's I, (Spatial) 
-Markov chains in `giddy`, or inequality and segregation measures in their
-respective packages. Although PySAL methods abstract from
-data sources, the library is currently designed to make workflows based on
-vector much smoother than those on raster. However, applications of these methods that rely on raster rather
-than vector data will likely appear more and more as new sources for data that
-traditionally have been generated in vector format are being released in raster 
-(e.g. population data in the [GHSL](https://ghsl.jrc.ec.europa.eu/), or
-demographic statistics from the [WorldPop
-project](https://www.worldpop.org/)).
-
-This project will develop a thin layer that interfaces functionality in PySAL
-with data provided in raster format. At their core, most methods in PySAL
-require an array-like data structure (e.g. one/two-dimensional 
-`numpy.ndarray`, `pandas.Series`/`pandas.DataFrame`) and a spatial weights
-matrix expressed in the `pysal.lib.weights.W` form. An interface to raster
-data will provide functionality to seamlessly build these objects from
-rasters. Raster access will be offloaded to `rasterio`, but the project will
-cover the steps required to transform the data structures provided by
-`rasterio` into those that PySAL expects. This includes, for example: identify
-missing values in the raster and eliminate them from the computation of
-spatial weights matrix, reshaping and alignment of raster data with spatial
-weights matrix, or processing of outputs from pysal to write them out using
-`rasterio`. Once these steps have been accomplished, the project could also
-identify areas in the analytical libraries of interest (e.g. `esda`, `giddy`)
-that could be optimised to scale them to the size raster datasets usually
-feature.
-
-### Skills
-
-- Experience in dealing with raster data (e.g. GeoTIFF), ideally in python
-  (through `rasterio`)
-- Familiarity with PySAL main data structures
-- General familiarity with `pandas` and `geopandas` data structures
-  (e.g. `Geo/DataFrames`, `Geo/Series`), and data manipulation operations
-  available in `pandas`
-
-### Related Readings
-
-- Documentation for [`esda`](https://esda.readthedocs.io/en/latest/), 
-  [`giddy`](https://giddy.readthedocs.io/en/latest/), 
-  [`inequality`](https://inequality.readthedocs.io/en/latest/),
-  [`segregation`](https://github.com/pysal/segregation)
-- Documentation for [`rasterio`](https://rasterio.readthedocs.io/en/latest/)
-
-### Difficulty Level: `low`/`intermediate`
-
-### Mentors
-
-- [Dani Arribas-Bel](https://github.com/darribas)
-- [Serge Rey](https://github.com/sjsrey)
-- [Levi Wolf](https://github.com/ljwolf)
-
-## Panel Data Spatial Econometrics
-
-With the exception of seemingly unrelated regressions (SUR), the models covered in pysal.spreg only deal with cross-sectional data. There is a lack of support to deal with common spatial panel model settings, i.e., situations with observations in both the spatial and time domain.
-
-The goal of this project is to extend the functionality in pysal.spreg with data handling, estimation methods and specification tests for both static and dynamic spatial panel models. This will cover fixed effects as well as random effects specifications. The initial focus will be on models where the cross-sectional dimension dominates (N >> T), and include estimation methods and specification tests for spatial lag, spatial error and spatial Durbin specifications. The ultimate goal is to also include functionality to deal with more general spatial effects in models with both large N and large T.
-
-### Skills
-- Familiarity with pysal.spreg, Scipy sparse matrices (scipy.sparse) and Numpy
-- Solid understanding of panel data econometrics and fundamentals of spatial econometrics
-
-### Related Readings:
-- Anselin, Luc, Julie Le Gallo and Hubert Jayet (2008).  Spatial panel econometrics. In L. Matyas and P. Sevestre (Eds.), The Econometrics of Panel Data, Fundamentals and Recent Developments in Theory and Practice (3rd Edition), pp. 627-662. Berlin: Springer-Verlag.
-- Lee, Lung-Fei and Jihay Yu (2011). Estimation of spatial panels. Foundations and Trends in Econometrics 4, 1-164.
-- Elhorst, J. Paul (2014). Spatial Econometrics, From Cross-Sectional Data to Spatial Panels. Berlin: Springer-Verlag.
-
-### Difficulty Level: intermediate
-
-### Mentors: Pedro Amaral, Luc Anselin, Sergio Rey
-
-
-## [ESDA enhancements](https://github.com/pysal/esda/issues/61) and/or [segregation statistic enhancements](https://github.com/pysal/segregation/issues/142) (updated for 2021)
+## [ESDA enhancements: New Estimators](https://github.com/pysal/esda/issues/61) and/or [segregation statistic enhancements](https://github.com/pysal/segregation/issues/142)
 
 Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in understanding spatial data. There have been a range of statistics proposed over the years, with more on the horizon. However, there remains a need to implement these statistics in contemporary programming languages. PySAL is currently looking for a GSoC student that would be interested in implementing statistics like:
 
-- multinomial join counts (i.e. multiclass/color)
+- multinomial join counts (i.e. multiclass/color) (`intermediate`)
 
-- cage statistic criterion for aggregation error
+- cage statistic criterion for aggregation error (`hard`)
 
-- local gamma
+- local gamma statistic (`easy`)
 
-- [Local Spatial Dispersion (LSD)](https://www.tandfonline.com/doi/full/10.1080/13658816.2017.1402914?casa_token=Tt2BJB5rQd4AAAAA%3AWzH4yurHaXw1gdrkQq4kBWpsggkHjVu7qZMlJC9CCvUpe_mJlCqMcAr0ytHUeiqSpH6JcMYGTgI8vg)
+- [Local Spatial Dispersion (LSD)](https://www.tandfonline.com/doi/full/10.1080/13658816.2017.1402914?casa_token=Tt2BJB5rQd4AAAAA%3AWzH4yurHaXw1gdrkQq4kBWpsggkHjVu7qZMlJC9CCvUpe_mJlCqMcAr0ytHUeiqSpH6JcMYGTgI8vg) (`intermediate`)
 
-- [Distortion Index](https://github.com/pysal/segregation/issues/142) 
+- [Distortion Index](https://github.com/pysal/segregation/issues/142) (`easy`)
 
-- [Rathelot's Index](https://github.com/pysal/segregation/issues/36)
+- [Rathelot's Index](https://github.com/pysal/segregation/issues/36) (`easy`)
 
-- Expanding reporting capabilities of existing statistics in the submodule (e.g., Sokal VarI for local Moran, Saddlepoint approximation for local moran, [bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others)
+- Expanding reporting capabilities of existing statistics in the submodule (e.g. Saddlepoint approximation for local moran, [bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others) (`easy`)
 
+### Difficulty Level: dependent on the statistic, anywhere from `easy` to `hard`. 
 
-### Difficulty Level: dependent on the statistic, anywhere from `easy` to `high`
+### Mentors
+- Jeff Sauer (@jeffcsauer)
+- Levi Wolf (@ljwolf)
+- Serge Rey (@sjsrey)
+
+## [Interfaces for consistent statistical analysis]
+
+Our packages for exploratory spatial data analysis (ESDA), spatial regression, and map classification are thoroughly-used parts of our library. The APIs for these different packages vary significantly, and can be challenging for new users. Setting out a clear and consistent pattern, such as that defined in [Scikit-Learn](https://scikit-learn.org/stable/developers/develop.html, can make our library easier to compose, use, and extend. Thus, this project would accept students interested in exploring a code covenant for these packages. The code would primarily be *interface*, not *statistical* code, and we would be seeing students to
+1. separate estimation, validity-checking, and diagnostic code from our current clases
+2. co-develop (or adopt existing) consistent APIs for supervised and unsupervised geographical estimators
+3. implement these new classes using a mix-in strategy, as seen in Scikit-Learn, alongside the stripped-down functions for estimation. 
+
+### Mentors
+- Levi Wolf (@ljwolf)
+- Dani Arribas-Bel (@darribas)
+- Serge Rey (@sjsrey)
 
 ## Open Source Facility Location Modeling (spopt) Development 
+
 Facility location modeling is critically important for both public- and private-sector application, planning, and decision-making contexts. Currently, most of the facility location modeling has been implemented by commercial software such as the Location-Allocation tool in ArcGIS Network Analyst. There are a few limitations to this widely used tool. First, it can only deal with network distance rather than other types of distance measures. Further, heuristic methods have been used to solve the optimization problems and the solution quality cannot be guaranteed. Some of the open-source tools have been developed in both Python and R on this topic such as [PySpatialOpt](https://github.com/apulverizer/pyspatialopt) and [Maxcovr](https://github.com/njtierney/maxcovr). However, the comprehensive development of an open-source facility location modeling toolset is needed to reduce the barrier to implement facility location modeling in the future. 
 
-PySAL is currently looking for a GSoC student that would be interested in implementing models like:
+PySAL is currently looking for a GSoC student that would be interested in working with the [`spopt`](https://github.com/pysal/spopt) package to implement models like:
 
-- LSCP/MCLP/BCLP (coverage models)
+- Location Set Covering Problem
+- Maximum Coverage Location Problem 
+- Branch Coverage Location Problem 
 - p-Median/p-Center (location-allocation models)
 - p-Dispersion (dispersion model)
 - implement model components such as facility capacity, demand unit shape, demand weight, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) and optimization packages([PULP](https://github.com/coin-or/pulp)).
@@ -200,10 +141,6 @@ PySAL is an open source project and as such we invite contributions from any
 interested developer. If you have an idea for an enhancement for PySAL please
 contact one of the [developers](https://github.com/orgs/pysal/people) to
 discuss the possibilities for the project in GSOC21.
-
-Some of the above guidelines were 'borrowed' from previously successful GSoC
-Mentoring Organizations, such as [Julia](http://julialang.org) and
-[Statsmodels](http://statsmodels.sourceforge.net).
 
 ## Timeline
 
