@@ -98,6 +98,7 @@ PySAL is currently looking for a GSoC student that would be interested in workin
 - p-Median/p-Center (location-allocation models)
 - p-Dispersion (dispersion model)
 - implement model components such as facility capacity, demand unit shape, demand weight, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) and optimization packages([PULP](https://github.com/coin-or/pulp)).
+- see examples [in `pysal/spaghetti`](https://pysal.org/spaghetti/notebooks/facility-location.html)
 
 ### Related Reading
 - [Open-Source Approaches for Location Coverage Modelling](https://link.springer.com/chapter/10.1007/978-3-030-58232-6_7)
@@ -113,7 +114,7 @@ PySAL is currently looking for a GSoC student that would be interested in workin
 ### Mentors
 - [Levi John Wolf](https://github.com/ljwolf)
 - [Qunshan Zhao](https://github.com/qszhao)
-- [James Gaboardi](https://github.com/jGaboardi) see example [in `spaghetti`](https://pysal.org/spaghetti/notebooks/facility-location.html)
+- [James Gaboardi](https://github.com/jGaboardi)
 
 ## Point pattern analysis extension
 
