@@ -65,7 +65,7 @@ Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in u
 
 - Lee's local spatial pearson statistic and local aspatial pearson/local Tau migration from `giddy`.
 
-- [Local neighbour match test](https://doi.org/10.1111/gean.12237)
+- [Local neighbour match test](https://doi.org/10.1111/gean.12237) (`easy`)
 
 - Expanding reporting capabilities of existing statistics in the submodule (e.g. Saddlepoint approximation for local moran, [bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others) (`easy`)
 
