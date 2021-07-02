@@ -1,3 +1,6 @@
+# 2021-08-05
+[Notes](https://hackmd.io/WRmdutCbRWemPEUP3eT0PA?both)
+
 # 2021-07-02
 [Notes](https://hackmd.io/FBCJBKt8Q36kw7nbVPFYZA?both)
 
