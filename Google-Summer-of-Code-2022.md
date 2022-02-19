@@ -117,6 +117,37 @@ PySAL is currently looking for a GSoC student that would be interested in workin
 - [Qunshan Zhao](https://github.com/qszhao)
 - [James Gaboardi](https://github.com/jGaboardi)
 
+## Street network simplification
+
+Broadly speaking, street network analysis can be split into two subgroups - *transportation-focused* and *morphological*. Although these subgroups frequently overlap, they each require slightly different input data. The former often needs detailed transportation geometry, e.g. roundabouts, dual carriageways, etc. The latter needs a network cleared of such structures. The issue is that the data (like street networks from OpenStreetMap) often follow the first model and complicates most morphological analysis. PySAL's `momepy`, a module focusing on morphology, currently lacks advanced network preprocessing methods that would simplify the transportation-based network to a morphological one. 
+
+The successful GSoC project will develop tools within the `momepy.preprocessing` module that enable parametrized simplification and topological correction of street networks, dealing with node and edge consolidations. Furthermore, the method should be source-agnostic (unlike some simplification methods in OSMnx depending on OSM tags) to allow wide applicability. 
+
+### Skills
+
+Familiarity with GeoPandas data structures (GeoSeries, GeoDataFrame) and NetworkX graphs
+
+### Difficulty level
+
+intermediate / advanced
+
+### Mentors
+
+- Martin Fleischmann ([@martinfleis](https://github.com/martinfleis))
+- James Gaboardi ([@jGaboardi](https://github.com/jGaboardi))
+- Andres Morfin Veytia ([@amorfinv](https://github.com/amorfinv))
+
+### Resources
+
+Some of the existing tools offer partial funcionality:
+
+- [`momepy.preprocessing` module](http://docs.momepy.org/en/stable/api.html#preprocessing)
+- [`osmnx.simplification` module](https://osmnx.readthedocs.io/en/stable/osmnx.html#module-osmnx.simplification)
+- [`cityseer`](https://cityseer.benchmarkurbanism.com/guide/#graph-cleaning) cleaning tools (note that `cityseer` has an incompatible license)
+
+Additional resources:
+- [@martinfleis's experiments](https://github.com/martinfleis/network_simplification)
+
 ## Other
 
 PySAL is an open source project and as such we invite contributions from any
