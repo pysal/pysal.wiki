@@ -1,0 +1,125 @@
+# Google Summer of Code 2022
+
+
+[PySAL](https://github.com/pysal/pysal) is inviting students to join in PySAL's development by applying for
+[Google Summer of Code 2022](https://summerofcode.withgoogle.com).
+This is the seventh year PySAL will be seeking to participate, and are submitting underneath the
+[NumFocus Organization](https://numfocus.org/programs/google-summer-code).
+
+## Introduction
+
+PySAL is an open source library of spatial analysis functions written in
+Python intended to support the development of high level applications. See
+our [documentation](https://pysal.org/pysal) for more
+details. The
+[developer guide](https://pysal.readthedocs.org/en/latest/developers/index.html)
+describes in more details how to make contributions to PySAL and our work
+flow for contributing to the project. Our
+[issues](https://github.com/pysal/pysal/issues) are also on github, which
+include bug reports and 'wishlist' items and enhancement plans and ideas.
+
+If you are interested in participating in GSoC as a student, the best
+approach is to become an active and engaged contributor to the project
+right away. You should take a look at some of the
+[existing issues](https://github.com/pysal/pysal/issues) on GitHub and
+see if there are any you think you might be able to take a crack at.
+Try submitting a pull request for something and start getting the hang
+of the process and interacting with the PySAL code base and
+[development community](https://github.com/orgs/pysal/people). 
+It is a good idea to start on your proposal early, post a draft to the
+[pysal chat room](https://gitter.im/pysal/pysal)
+and iterate based on the feedback you receive. This will not only improve
+the quality of your proposal, but also help you find a suitable mentor.
+
+# Project Ideas 
+
+Below is a listing of possible projects that students might consider.
+We also encourage students to propose their own projects, though several
+of the following topics are relatively high on our priority list.
+Our priority list is flexible, and it is important that the topic
+matches the interest and background of the student.
+
+When considering the following projects, don't be put off by the knowledge
+prerequisites -- you don't need to be an expert, and there is some scope for
+research and learning within the GSoC period. However, familiarity with and
+interest in the subject area and involved technologies will be helpful!
+
+
+## [ESDA enhancements: New Estimators](https://github.com/pysal/esda/issues/61) and/or [segregation statistic enhancements](https://github.com/pysal/segregation/issues/142)
+
+Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in understanding spatial data. There have been a range of statistics proposed over the years, with more on the horizon. However, there remains a need to implement these statistics in contemporary programming languages. PySAL is currently looking for a GSoC student that would be interested in implementing statistics like:
+
+- multinomial join counts (i.e. multiclass/color) (`intermediate`)
+
+- cage statistic criterion for aggregation error (`hard`)
+
+- local gamma statistic (`easy`)
+
+- [Local Spatial Dispersion (LSD)](https://www.tandfonline.com/doi/full/10.1080/13658816.2017.1402914?casa_token=Tt2BJB5rQd4AAAAA%3AWzH4yurHaXw1gdrkQq4kBWpsggkHjVu7qZMlJC9CCvUpe_mJlCqMcAr0ytHUeiqSpH6JcMYGTgI8vg) (`intermediate`)
+
+- [Distortion Index](https://github.com/pysal/segregation/issues/142) (`easy`)
+
+- [Rathelot's Index](https://github.com/pysal/segregation/issues/36) (`easy`)
+
+- [Distance decay/variogram estimators](https://github.com/pysal/esda/issues/125) (`intermediate`)
+
+- Lee's local spatial pearson statistic and local aspatial pearson/local Tau migration from `giddy`.
+
+- [Local neighbour match test](https://doi.org/10.1111/gean.12237) (`easy`)
+
+- Expanding reporting capabilities of existing statistics in the submodule (e.g. Saddlepoint approximation for local moran, [bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others) (`easy`)
+
+### Difficulty Level: dependent on the statistic, anywhere from `easy` to `hard`. 
+
+### Mentors
+- Levi Wolf (@ljwolf)
+- Serge Rey (@sjsrey)
+
+## Interfaces for consistent statistical analysis
+
+Our packages for exploratory spatial data analysis (ESDA), spatial regression, and map classification are thoroughly-used parts of our library. The APIs for these different packages vary significantly, and can be challenging for new users. Setting out a clear and consistent pattern, such as that defined in [Scikit-Learn](https://scikit-learn.org/stable/developers/develop.html), can make our library easier to compose, use, and extend. Thus, this project would accept students interested in exploring a code covenant for these packages. The code would primarily be *interface*, not *statistical* code, and we would be seeing students to
+1. separate estimation, validity-checking, and diagnostic code from our current clases
+2. co-develop (or adopt existing) consistent APIs for supervised and unsupervised geographical estimators
+3. implement these new classes using a mix-in strategy, as seen in Scikit-Learn, alongside the stripped-down functions for estimation. 
+
+### Mentors
+- Levi Wolf (@ljwolf)
+- Taylor Oshan (@tayoshan)
+- Serge Rey (@sjsrey)
+
+## Open Source Facility Location Modeling (spopt) Development 
+
+Facility location modeling is critically important for both public- and private-sector application, planning, and decision-making contexts. Currently, most of the facility location modeling has been implemented by commercial software such as the Location-Allocation tool in ArcGIS Network Analyst. There are a few limitations to this widely used tool. First, it can only deal with network distance rather than other types of distance measures. Further, heuristic methods have been used to solve the optimization problems and the solution quality cannot be guaranteed. Some of the open-source tools have been developed in both Python and R on this topic such as [PySpatialOpt](https://github.com/apulverizer/pyspatialopt) and [Maxcovr](https://github.com/njtierney/maxcovr). However, the comprehensive development of an open-source facility location modeling toolset is needed to reduce the barrier to implement facility location modeling in the future. 
+
+PySAL is currently looking for a GSoC student that would be interested in working with the [`spopt`](https://github.com/pysal/spopt) package to implement models like:
+
+- Location Set Covering Problem
+- Maximum Coverage Location Problem 
+- Branch Coverage Location Problem 
+- p-Median/p-Center (location-allocation models)
+- p-Dispersion (dispersion model)
+- implement model components such as facility capacity, demand unit shape, demand weight, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) and optimization packages([PULP](https://github.com/coin-or/pulp)).
+- see examples [in `pysal/spaghetti`](https://pysal.org/spaghetti/notebooks/facility-location.html)
+
+### Related Reading
+- [Open-Source Approaches for Location Coverage Modelling](https://link.springer.com/chapter/10.1007/978-3-030-58232-6_7)
+- [Business site selection, location analysis, and GIS](https://www.wiley.com/en-us/Business+Site+Selection%2C+Location+Analysis+and+GIS-p-9780470191064)
+- [Location covering models: history, applications and advancements](https://www.springer.com/gb/book/9783319998459)
+
+### Skills
+- interest in facility location modeling and spatial optimization
+- knowledge and experience with facility location modeling theories and optimization solvers are preferred
+
+### Difficulty Level: intermediate
+
+### Mentors
+- [Levi John Wolf](https://github.com/ljwolf)
+- [Qunshan Zhao](https://github.com/qszhao)
+- [James Gaboardi](https://github.com/jGaboardi)
+
+## Other
+
+PySAL is an open source project and as such we invite contributions from any
+interested developer. If you have an idea for an enhancement for PySAL please
+contact one of the [developers](https://github.com/orgs/pysal/people) to
+discuss the possibilities for the project in GSOC21.
