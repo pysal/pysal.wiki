@@ -137,6 +137,10 @@ intermediate / advanced
 - James Gaboardi ([@jGaboardi](https://github.com/jGaboardi))
 - Andres Morfin Veytia ([@amorfinv](https://github.com/amorfinv))
 
+### Project size
+
+~350 hours
+
 ### Resources
 
 Some of the existing tools offer partial funcionality:
