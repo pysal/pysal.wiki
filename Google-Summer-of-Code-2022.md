@@ -101,12 +101,9 @@ Our packages for exploratory spatial data analysis (ESDA), spatial regression, a
 
 Facility location modeling is critically important for both public- and private-sector application, planning, and decision-making contexts. Currently, most of the facility location modeling has been implemented by commercial software such as the Location-Allocation tool in ArcGIS Network Analyst. There are a few limitations to this widely used tool. First, it can only deal with network distance rather than other types of distance measures. Further, heuristic methods have been used to solve the optimization problems and the solution quality cannot be guaranteed. Some of the open-source tools have been developed in both Python and R on this topic such as [PySpatialOpt](https://github.com/apulverizer/pyspatialopt) and [Maxcovr](https://github.com/njtierney/maxcovr). However, the comprehensive development of an open-source facility location modeling toolset is needed to reduce the barrier to implement facility location modeling in the future. 
 
-PySAL is currently looking for a GSoC student that would be interested in working with the [`spopt`](https://github.com/pysal/spopt) package to implement models like:
+We had a very successful GSOC project for the [`spopt`](https://github.com/pysal/spopt) package from last year and PySAL is currently looking for a GSoC student that would be interested in further improve the spopt package to implement models like:
 
-- Location Set Covering Problem
-- Maximum Coverage Location Problem 
-- Branch Coverage Location Problem 
-- p-Median/p-Center (location-allocation models)
+- Backup Coverage Location Problem 
 - p-Dispersion (dispersion model)
 - implement model components such as facility capacity, demand unit shape, demand weight, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) and optimization packages([PULP](https://github.com/coin-or/pulp)).
 - see examples [in `pysal/spaghetti`](https://pysal.org/spaghetti/notebooks/facility-location.html)
@@ -126,6 +123,10 @@ PySAL is currently looking for a GSoC student that would be interested in workin
 - [Levi John Wolf](https://github.com/ljwolf)
 - [Qunshan Zhao](https://github.com/qszhao)
 - [James Gaboardi](https://github.com/jGaboardi)
+
+### Project Size 
+
+350 hours
 
 ## Street network simplification
 
@@ -167,4 +168,4 @@ Additional resources:
 PySAL is an open source project and as such we invite contributions from any
 interested developer. If you have an idea for an enhancement for PySAL please
 contact one of the [developers](https://github.com/orgs/pysal/people) to
-discuss the possibilities for the project in GSOC21.
+discuss the possibilities for the project in GSOC22.
