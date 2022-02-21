@@ -99,14 +99,14 @@ Our packages for exploratory spatial data analysis (ESDA), spatial regression, a
 
 ## Open Source Facility Location Modeling (spopt) Development 
 
-Facility location modeling is critically important for both public- and private-sector application, planning, and decision-making contexts. Currently, most of the facility location modeling has been implemented by commercial software such as the Location-Allocation tool in ArcGIS Network Analyst. There are a few limitations to this widely used tool. First, it can only deal with network distance rather than other types of distance measures. Further, heuristic methods have been used to solve the optimization problems and the solution quality cannot be guaranteed. Some of the open-source tools have been developed in both Python and R on this topic such as [PySpatialOpt](https://github.com/apulverizer/pyspatialopt) and [Maxcovr](https://github.com/njtierney/maxcovr). However, the comprehensive development of an open-source facility location modeling toolset is needed to reduce the barrier to implement facility location modeling in the future. 
+Facility location modeling is critically important for both public- and private-sector application, planning, and decision-making contexts. Currently, most of the facility location modeling has been implemented by commercial software such as the Location-Allocation tool in ArcGIS Network Analyst. Some of the open-source tools have been developed in both Python and R on this topic such as [PySpatialOpt](https://github.com/apulverizer/pyspatialopt) and [Maxcovr](https://github.com/njtierney/maxcovr). However, the comprehensive development of an open-source facility location modeling toolset is needed to reduce the barrier to implement facility location modeling in the future. 
 
-We had a very successful GSOC project for the [`spopt`](https://github.com/pysal/spopt) package from last year and PySAL is currently looking for a GSoC student that would be interested in further improve the spopt package to implement models like:
+We had a very successful GSOC project for the [`spopt`](https://github.com/pysal/spopt) package from last year and we developed 4 basic models including LSCP, MCLP, P-median, and P-centre. This year PySAL is currently looking for a GSoC student that would be interested in further improve the spopt package to implement models like:
 
 - Backup Coverage Location Problem 
-- p-Dispersion (dispersion model)
+- p-Dispersion (dispersion model) under different neighborhood restriction
 - implement model components such as facility capacity, demand unit shape, demand weight, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) and optimization packages([PULP](https://github.com/coin-or/pulp)).
-- see examples [in `pysal/spaghetti`](https://pysal.org/spaghetti/notebooks/facility-location.html)
+- see examples [in `example1`](https://github.com/jGaboardi/AAG_16/blob/master/AAG_16.ipynb) and [in 'example2'](https://github.com/jGaboardi/Facility_Location)
 
 ### Related Reading
 - [Open-Source Approaches for Location Coverage Modelling](https://link.springer.com/chapter/10.1007/978-3-030-58232-6_7)
