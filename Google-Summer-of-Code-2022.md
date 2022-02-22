@@ -102,8 +102,8 @@ Facility location modeling is critically important for both public- and private-
 We had a very successful GSOC project for the [`spopt`](https://github.com/pysal/spopt) package from last year and we developed 4 basic models including LSCP, MCLP, P-median, and P-centre. This year PySAL is currently looking for a GSoC student that would be interested in further improve the spopt package to implement models like:
 
 - Backup Coverage Location Problem 
-- p-Dispersion (dispersion model) under different neighborhood restriction
-- implement model components such as facility capacity, demand unit shape, demand weight, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) and optimization packages([PULP](https://github.com/coin-or/pulp)).
+- p-Dispersion (dispersion model) under different neighborhood restriction and max-min-min dispersion
+- implement model components such as facility capacity, demand unit shape, demand weight, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) and optimization packages([PULP](https://github.com/coin-or/pulp))
 - see examples in [example1](https://github.com/jGaboardi/AAG_16/blob/master/AAG_16.ipynb) and in [example2](https://github.com/jGaboardi/Facility_Location)
 
 ### Related Reading
