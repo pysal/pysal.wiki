@@ -67,7 +67,19 @@ Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in u
 
 - Expanding reporting capabilities of existing statistics in the submodule (e.g. Saddlepoint approximation for local moran, [bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others) (`easy`)
 
-### Difficulty Level: dependent on the statistic, anywhere from `easy` to `hard`. 
+### Difficulty Level: 
+
+dependent on the statistic, anywhere from `easy` to `hard`. Consult difficulty ratings on statistics themselves.
+
+### Expected outcomes: 
+
+User-class implementations of a set of the above statistics
+
+### Skills required/preferred:
+
+- knowledge of Python (required)
+- introductory statistics (required)
+- spatial statistics experience (preferred)
 
 ### Mentors
 - Levi Wolf (@ljwolf)
@@ -95,6 +107,20 @@ Our packages for exploratory spatial data analysis (ESDA), spatial regression, a
 
 350 hours
 
+### Expected outcomes
+
+Formula interfaces and/or scikit-style estimators for classes across `esda` and `spreg`. 
+
+### Skills required
+
+- familiarity with scikit-learn (required)
+- familiarity with R-like formula syntax (preferred)
+- experience using spatial statistical models and methods (preferred) 
+
+### Difficulty
+
+Hard, mainly due to both subject depth & breadth of changes required across the library. 
+
 ## Open Source Facility Location Modeling (spopt) Development 
 
 Facility location modeling is critically important for both public- and private-sector application, planning, and decision-making contexts. Currently, most of the facility location modeling has been implemented by commercial software such as the Location-Allocation tool in ArcGIS Network Analyst. Some of the open-source tools have been developed in both Python and R on this topic such as [PySpatialOpt](https://github.com/apulverizer/pyspatialopt) and [Maxcovr](https://github.com/njtierney/maxcovr). However, the comprehensive development of an open-source facility location modeling toolset is needed to reduce the barrier to implement facility location modeling in the future. 
@@ -115,7 +141,9 @@ We had a very successful GSOC project for the [`spopt`](https://github.com/pysal
 - interest in facility location modeling and spatial optimization
 - knowledge and experience with facility location modeling theories and optimization solvers are preferred
 
-### Difficulty Level: intermediate
+### Difficulty Level
+
+intermediate
 
 ### Mentors
 - [Levi John Wolf](https://github.com/ljwolf)
@@ -126,15 +154,26 @@ We had a very successful GSOC project for the [`spopt`](https://github.com/pysal
 
 350 hours
 
+### Expected outcomes: 
+
+Ready-to-use implementations of a subset of optimization models above
+
+### Skills: 
+
+- knowledge of Python (required)
+- Linear algebra (preferred)
+- Linear programming (preferred)
+- Spatial Optimization (preferred)
+
 ## Street network simplification
 
 Broadly speaking, street network analysis can be split into two subgroups - *transportation-focused* and *morphological*. Although these subgroups frequently overlap, they each require slightly different input data. The former often needs detailed transportation geometry, e.g. roundabouts, dual carriageways, etc. The latter needs a network cleared of such structures. The issue is that the data (like street networks from OpenStreetMap) often follow the first model and complicates most morphological analysis. PySAL's `momepy`, a module focusing on morphology, currently lacks advanced network preprocessing methods that would simplify the transportation-based network to a morphological one. 
 
 The successful GSoC project will develop tools within the `momepy.preprocessing` module that enable parametrized simplification and topological correction of street networks, dealing with node and edge consolidations. Furthermore, the method should be source-agnostic (unlike some simplification methods in OSMnx depending on OSM tags) to allow wide applicability. 
 
-### Skills
+### Required/Preferred Skills
 
-Familiarity with GeoPandas data structures (GeoSeries, GeoDataFrame) and NetworkX graphs
+- Familiarity with GeoPandas data structures (GeoSeries, GeoDataFrame) and NetworkX graphs (required)
 
 ### Difficulty level
 
@@ -160,6 +199,10 @@ Some of the existing tools offer partial funcionality:
 
 Additional resources:
 - [@martinfleis's experiments](https://github.com/martinfleis/network_simplification)
+
+### Expected outcomes: 
+
+User-class implementations of a set of the above statistic
 
 ## Other
 
