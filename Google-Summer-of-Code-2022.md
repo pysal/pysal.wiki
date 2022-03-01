@@ -130,7 +130,7 @@ We had a very successful GSOC project for the [`spopt`](https://github.com/pysal
 - Backup Coverage Location Problem 
 - p-Dispersion (dispersion model) under different neighborhood restriction and max-min-min dispersion
 - implement model components such as facility capacity, demand unit shape, distance metric, and solution approach by incorporating open-source GIS(networkX, geopandas, shapely) 
-- see examples in [example1](https://github.com/jGaboardi/AAG_16/blob/master/AAG_16.ipynb) and in [example2](https://github.com/jGaboardi/Facility_Location)
+- see examples in [example1](https://github.com/jGaboardi/AAG_16/blob/master/AAG_16.ipynb), [example2](https://github.com/jGaboardi/Facility_Location), and [example3](https://github.com/gis-ops/location-allocation)
 
 ### Related Reading
 - [Open-Source Approaches for Location Coverage Modelling](https://link.springer.com/chapter/10.1007/978-3-030-58232-6_7)
