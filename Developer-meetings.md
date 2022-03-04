@@ -1,5 +1,9 @@
+# 2022-04-01
+[Notes](https://hackmd.io/O4r0Dx9-T_WRLAvQpYn3MA?both)
+
 # 2022-03-04
 [Notes](https://hackmd.io/lly69Sg5SUKZ4DTZ71Dy-w)
+
 # 2022-02-04
 [Notes](https://hackmd.io/NVE_NKDVTE6wkb7PD3pAlg)
 
