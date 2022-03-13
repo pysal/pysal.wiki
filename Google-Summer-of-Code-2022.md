@@ -51,21 +51,27 @@ Exploratory Spatial Data Analysis (ESDA) is one of the most important steps in u
 
 - multinomial join counts (i.e. multiclass/color) (`intermediate`)
 
-- cage statistic criterion for aggregation error (`hard`)
+- CAGE statistic criterion for aggregation error ([paper](https://arxiv.org/abs/1502.01974)) (`hard`)
 
 - local gamma statistic (`easy`)
 
-- [Local Spatial Dispersion (LSD)](https://www.tandfonline.com/doi/full/10.1080/13658816.2017.1402914?casa_token=Tt2BJB5rQd4AAAAA%3AWzH4yurHaXw1gdrkQq4kBWpsggkHjVu7qZMlJC9CCvUpe_mJlCqMcAr0ytHUeiqSpH6JcMYGTgI8vg) (`intermediate`)
+- Local Spatial Dispersion (LSD) ([paper](https://github.com/pysal/pysal/files/8239919/A.statistical.test.on.the.local.effects.of.spatially.structured.variance.pdf)) (`intermediate`)
 
-- [Rathelot's Index](https://github.com/pysal/segregation/issues/36) (`easy`)
+- [Rathelot's Index](https://github.com/pysal/segregation/issues/36) 
+([paper](https://github.com/pysal/pysal/files/8239929/Measuring.Segregation.When.Units.are.Small.A.Parametric.Approach.pdf)) (`easy`)
+
 
 - [Distance decay/variogram estimators](https://github.com/pysal/esda/issues/125) (`intermediate`)
 
-- Lee's local spatial pearson statistic and local aspatial pearson/local Tau migration from `giddy`.
+- Cleaining up, finishing permutation inference, and testing [Lee's local spatial pearson statistic and local aspatial pearson](https://github.com/pysal/esda/blob/master/esda/lee.py) (`easy`)
 
-- [Local neighbour match test](https://doi.org/10.1111/gean.12237) (`easy`)
+- [Local Tau](https://github.com/pysal/giddy/blob/master/giddy/rank.py#L420) migration from `giddy`. (`easy`)
 
-- Expanding reporting capabilities of existing statistics in the submodule (e.g. Saddlepoint approximation for local moran, [bootstrap inference for LOSH](https://link.springer.com/article/10.1007/s00168-014-0605-5), and others) (`easy`)
+- [Local neighbour match test](https://github.com/pysal/pysal/files/8239926/Geographical.Analysis.-.2020.-.Anselin.-.Tobler.s.Law.in.a.Multivariate.World.pdf) (`easy`)
+
+- Expanding reporting capabilities of existing statistics in the submodule (e.g. Saddlepoint approximation for local moran, bootstrap inference for LOSH ([paper](https://github.com/pysal/pysal/files/8239932/Xu2014_Article_ANoteOnTheNullDistributionOfTh.pdf)), and others methods implemented, for example, in [`spdep`](https://www.rdocumentation.org/packages/spdep/versions/1.2-2)) (`easy`)
+
+- [Alternative p-value computation methods for simulated statistics](https://github.com/pysal/esda/issues/199) (`easy`)
 
 ### Difficulty Level: 
 
