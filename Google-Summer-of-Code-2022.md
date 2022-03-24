@@ -208,7 +208,7 @@ Additional resources:
 
 ### Expected outcomes: 
 
-User-class implementations of a set of the above statistic
+A set of functions providing a parametrized simplification and topological correction of street networks.
 
 ## Other
 
