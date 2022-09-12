@@ -1,4 +1,4 @@
-# 2022-10-07
+# 2022-10-06
 [Notes](https://hackmd.io/hc3GE7aUQ12ZOCzA5JxtoA?both)
 
 # 2022-09-02
