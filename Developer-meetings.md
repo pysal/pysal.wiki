@@ -1,3 +1,9 @@
+# 2022-12-01
+[Notes](https://hackmd.io/LhnHocPEROKKzWUB1dwDPQ?both)
+
+# 2022-11-03
+[Notes](https://hackmd.io/TYQfgqkySKe2haBPuabqaA?both)
+
 # 2022-10-06
 [Notes](https://hackmd.io/hc3GE7aUQ12ZOCzA5JxtoA?both)
 
