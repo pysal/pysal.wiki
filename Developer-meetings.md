@@ -1,3 +1,9 @@
+# 2023-07-06
+[Notes](https://hackmd.io/nfekc9GxSwSYuzLO66MujQ?both)
+
+# 2023-06-01
+[Notes](https://hackmd.io/mc9ZnMt8SUaKJJPMDmlYyQ?both)
+
 # 2023-05-04
 [Notes](https://hackmd.io/E4MiH0gvRFyKqPOzjtn7LQ?both)
 
