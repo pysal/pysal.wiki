@@ -146,4 +146,4 @@ Ready-to-use implementations of a subset of optimization models above
 PySAL is an open source project and as such we invite contributions from any
 interested developer. If you have an idea for an enhancement for PySAL please
 contact one of the [developers](https://github.com/orgs/pysal/people) to
-discuss the possibilities for the project in GSOC22.
+discuss the possibilities for the project in GSOC24.
