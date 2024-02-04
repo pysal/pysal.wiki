@@ -3,8 +3,7 @@
 
 [PySAL](https://github.com/pysal/pysal) is inviting students to join in PySAL's development by applying for
 [Google Summer of Code 2024](https://summerofcode.withgoogle.com).
-This is the seventh year PySAL will be seeking to participate, and are submitting underneath the
-[NumFocus Organization](https://numfocus.org/programs/google-summer-code).
+This is the eigth year PySAL will be seeking to participate.
 
 ## Introduction
 
