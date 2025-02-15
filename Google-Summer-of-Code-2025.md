@@ -119,6 +119,47 @@ It is considered `hard`-level project. This project combine python packaging, sp
 
 350 hours
 
+## Flow Refueling Location Models (Spatial Optimization - [spopt](https://github.com/pysal/spopt))
+
+Spopt is one of the subpackages of PySAL, which solves spatial optimization problems providing regionalization, and facility-location models through region and locate modules, respectively. Spatial optimization is a wide research area which not only covers facility location modeling, but also includes network coverage problems. Instead of locating central facilities to serve demand at fixed points in space in the traditional location-allocation problems, the flow-capturing location models (FCLM) designed by Hodgson (1990) aim to serve demand consisting of origin-destination flows along their shortest paths. The Flow Refueling Location models (FRLM) was extended from FCLM and was designed originally by Kuby & Lim (2005) to optimise the alternative fuel vehicles (i.e. EVs, hydrogen vehicles) refuelling problems. 
+
+Various extensions and better solution techniques of the models have been designed later on, including deviation FRLM, and the arc-cover-path-cover FRLM formulation. This problem has many variants, and it is a widely researched topic. 
+
+### Objective
+
+Develop FRLM and DFRLM for spopt.
+
+#### Ideas
+
+- Develop FRLM based on the arc-cover-path-cover formulation
+- Develop DFRLM
+- Integrate the input and output for effective open science workflow for similar types of analysis
+
+### Related Reading
+
+- FCLM publication: Hodgson, M. J. (1990). A Flow-Capturing Location-Allocation Model. Geographical Analysis, 22(3), 270–279. https://doi.org/10.1111/j.1538-4632.1990.tb00210.x
+- Original FRLM publication: Kuby, M., & Lim, S. (2005). The flow-refueling location problem for alternative-fuel vehicles. Socio-Economic Planning Sciences, 39(2), 125–145. https://doi.org/10.1016/j.seps.2004.03.001
+- DFRLM publication: Kim, J.-G., & Kuby, M. (2012). The deviation-flow refueling location model for optimizing a network of refueling stations. International Journal of Hydrogen Energy, 37(6), 5406–5420. https://doi.org/10.1016/j.ijhydene.2011.08.108
+- Arc-cover-path-cover FRLM publication: Capar, I., Kuby, M., Leon, V. J., & Tsai, Y.-J. (2013). An arc cover–path-cover formulation and strategic analysis of alternative-fuel station locations. European Journal of Operational Research, 227(1), 142–151. https://doi.org/10.1016/j.ejor.2012.11.033
+
+
+### Skills
+- interest in transportation network location-allocation problems and spatial optimization
+- knowledge and experience with network location-allocation theories (preferred)
+- familiarity with python packaging - OOP, tests, docs - (preferred)
+- spatial data science (preferred)
+
+### Difficulty Level
+
+It is considered `medium`-level project. This project combine python packaging, spatial optimization theories (operations research and linear algebra)
+
+### Mentors
+- [Qunshan Zhao](https://github.com/qszhao)
+- [Levi John Wolf](https://github.com/ljwolf)
+
+### Project Size 
+
+350 hours
 
 ## Other
 
