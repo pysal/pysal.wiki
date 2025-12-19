@@ -122,6 +122,6 @@ Contributors are encouraged to engage early with the PySAL community, review rel
 
 ### Related Reading
 
-  - Rey, S.J. (2025) "Mind the gap and the map: Measuring distributional and spatial income polarization." *Spatial Economic Analysis*   10.1080/17421772.2025.2606783
+  - Rey, S.J. (2025) "[Mind the gap and the map: Measuring distributional and spatial income polarization](https://github.com/user-attachments/files/24263388/sea.pdf)." *Spatial Economic Analysis*   10.1080/17421772.2025.2606783
 
 
