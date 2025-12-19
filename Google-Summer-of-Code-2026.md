@@ -124,4 +124,47 @@ Contributors are encouraged to engage early with the PySAL community, review rel
 
   - Rey, S.J. (2025) "[Mind the gap and the map: Measuring distributional and spatial income polarization](https://github.com/user-attachments/files/24263388/sea.pdf)." *Spatial Economic Analysis*   10.1080/17421772.2025.2606783
 
+---
+
+
+## **Modernize and Unify PySAL Ecosystem Documentation**
+
+### Short Description 
+Improve the discoverability, consistency, and usability of the PySAL documentation across the entire ecosystem by designing and implementing a modern documentation framework, migrating existing content to that framework, and creating tutorials and interactive examples.
+
+### Motivation
+PySAL is a rich ecosystem of spatial analysis packages for Python with extensive functionality ranging from spatial regression to network-based analysis and visualization. While comprehensive documentation exists (see https://pysal.org/docs/), it is inconsistent in structure and style across subpackages and lacks a unified, scalable framework for authoring, navigation, and interactive examples. A modern documentation experience will significantly lower the barrier to entry for new users, support reproducible spatial workflows, and make it easier for maintainers to keep documentation up to date.
+
+### Project Scope  
+A contributor will design and implement a unified documentation template and overall structure that can be shared by PySAL packages. The project involves:
+
+- Auditing the current documentation structure across PySAL subpackages, identifying gaps, inconsistencies, and missing content.
+- Selecting and configuring documentation tooling (e.g., Sphinx with MyST Markdown support, Jupyter Book or a similar framework), with support for consistent theming, search, versioning, and cross-package linking.
+- Migrating existing content from disparate sources into the unified structure for a subset of core PySAL subpackages (e.g., `libpysal`, `esda`, `spaghetti`, `inequality`, `splot`).
+- Creating interactive tutorials and notebooks that demonstrate common spatial analysis workflows and are executable via Binder or Colab.
+- Establishing a CI/CD workflow to automate documentation builds, link checking, and deployments on release.
+- Writing documentation contribution guidelines to help future contributors author and maintain high-quality documentation.
+
+### Expected Deliverables
+- A documented template and organizational structure for the PySAL documentation ecosystem.
+- Migrated and restructured documentation for a set of core subpackages.
+- A suite of interactive tutorial notebooks covering key spatial analysis tasks.
+- A CI workflow that validates, builds, and deploys documentation automatically.
+- A contribution guide describing best practices and workflows for future documentation contributions.
+
+### Skills Required
+- Proficiency in Python and familiarity with the scientific Python ecosystem.
+- Experience with documentation tooling such as Sphinx, MyST, Jupyter Book, or similar.
+- Familiarity with Markdown and reStructuredText, including generating API documentation from docstrings.
+- Ability to create clear instructional content and example-driven tutorials.
+
+### Project Size
+- **175 hours (Medium):** Unified documentation template, audit, migration of selected subpackages, and several tutorial notebooks.
+- **350 hours (Large):** Broader ecosystem migration, expanded tutorials, multi-version documentation deployment, and a comprehensive contribution guide.
+
+### Mentors
+- [Serge Rey](http://github.com/sjsrey)
+
+### Notes
+This project can be adapted based on the contributor’s interests, for example emphasizing interactive notebooks and teaching materials or focusing more heavily on documentation tooling and automation. Early engagement with mentors and initial documentation contributions are strongly encouraged.
 
