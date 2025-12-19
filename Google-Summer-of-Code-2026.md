@@ -140,7 +140,7 @@ A contributor will design and implement a unified documentation template and ove
 
 - Auditing the current documentation structure across PySAL subpackages, identifying gaps, inconsistencies, and missing content.
 - Selecting and configuring documentation tooling (e.g., Sphinx with MyST Markdown support, Jupyter Book or a similar framework), with support for consistent theming, search, versioning, and cross-package linking.
-- Migrating existing content from disparate sources into the unified structure for a subset of core PySAL subpackages (e.g., `libpysal`, `esda`, `spaghetti`, `inequality`, `splot`).
+- Migrating existing content from disparate sources into the unified structure for a subset of core PySAL subpackages (e.g., `libpysal`, `esda`, `segregation`, `inequality`).
 - Creating interactive tutorials and notebooks that demonstrate common spatial analysis workflows and are executable via Binder or Colab.
 - Establishing a CI/CD workflow to automate documentation builds, link checking, and deployments on release.
 - Writing documentation contribution guidelines to help future contributors author and maintain high-quality documentation.
