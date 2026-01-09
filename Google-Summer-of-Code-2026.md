@@ -164,7 +164,44 @@ A contributor will design and implement a unified documentation template and ove
 
 ### Mentors
 - [Serge Rey](http://github.com/sjsrey)
+- [Martin Fleischmann](http://github.com/martinfleis)
 
 ### Notes
 This project can be adapted based on the contributor’s interests, for example emphasizing interactive notebooks and teaching materials or focusing more heavily on documentation tooling and automation. Early engagement with mentors and initial documentation contributions are strongly encouraged.
+
+---
+
+## Implementation of geographically weighted matrix decomposition algorithms
+
+
+
+### Short Description 
+Implement geographically weighted matrix decomposition algorithms like Geographically Weighted Principal Component Analysis (GWPCA) on top of `libpysal.graph.Graph` to be included in the `gwlearn` sub-package of the PySAL federation, with scikit-learn compatible API.
+
+### Motivation
+PySAL has a long tradition in geographically explicit modelling. Recently, a new subproject named `gwlearn`, made use of the reimplementation of spatial weights matrices and built a suite of geographically weighted extensions of scikit-learn estimators for regression and classification problems. We would like to offer more of the functionality following the same design principles, making it easier to do spatially explicit modelling in Python.
+
+### Project Scope  
+A contributor will design and implement geographically weighted matrix decomposition algorithms on top of scikit-learn and libpysal:
+
+- Implementation of the framework for geographically weighted matrix decomposition
+- Implementation of GWPCA on top of the framework, including testing and documentation.
+- Exploration of implementation of other algorithms, as GW Factor Analysis
+
+### Expected Deliverables
+- Implementation of fully typed code
+- Documentation, including user guide extension
+- Test coverage
+
+### Skills Required
+- Proficiency in Python and familiarity with the scientific Python ecosystem.
+- Familiarity with scikit-learn
+- Background in spatial analysis or machine learning is expected.
+
+### Project Size
+- **175 hours (Medium):** Core implementation and GWPCA.
+- **350 hours (Large):** Extension to other decomposition algorithms.
+
+### Mentors
+- [Martin Fleischmann](http://github.com/martinfleis)
 
