@@ -2,7 +2,7 @@
 
 [PySAL](https://github.com/pysal/pysal) is inviting students to join in PySAL's development by applying for
 [Google Summer of Code 2026](https://summerofcode.withgoogle.com).
-This is the ninth year PySAL will be seeking to participate.
+This is the eleventh year PySAL will be seeking to participate.
 
 ## Introduction
 
