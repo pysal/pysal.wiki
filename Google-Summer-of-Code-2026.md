@@ -1,33 +1,9 @@
 
 
-[PySAL](https://github.com/pysal/pysal) is inviting students to join in PySAL's development by applying for
-[Google Summer of Code 2026](https://summerofcode.withgoogle.com).
-This is the eleventh year PySAL will be seeking to participate.
-
 ## Introduction
 
-PySAL is an open source library of spatial analysis functions written in
-Python intended to support the development of high level applications. See
-our [documentation](https://pysal.org/pysal) for more
-details. The
-[developer guide](https://pysal.readthedocs.org/en/latest/developers/index.html)
-describes in more details how to make contributions to PySAL and our work
-flow for contributing to the project. Our
-[issues](https://github.com/pysal/pysal/issues) are also on github, which
-include bug reports and 'wishlist' items and enhancement plans and ideas.
+PySAL is an open source library of spatial analysis functions written in Python intended to support the development of high level applications. See our [documentation](https://pysal.org/pysal) for more details. The [developer guide](https://pysal.readthedocs.org/en/latest/developers/index.html) describes in more detail how to make contributions to PySAL and our workflow for contributing to the project. Our [issues](https://github.com/pysal/pysal/issues) are hosted on GitHub and include bug reports, enhancement plans, and wishlist items. **All prospective contributors are expected to review and adhere to the [PySAL GSoC Contribution Policy](https://github.com/pysal/pysal/wiki/GSOC-Contribution-Policy) before initiating any GSoC-related discussion, issue, or pull request**.
 
-If you are interested in participating in GSoC as a student, the best
-approach is to become an active and engaged contributor to the project
-right away. You should take a look at some of the
-[existing issues](https://github.com/pysal/pysal/issues) on GitHub and
-see if there are any you think you might be able to take a crack at.
-Try submitting a pull request for something and start getting the hang
-of the process and interacting with the PySAL code base and
-[development community](https://github.com/orgs/pysal/people). 
-It is a good idea to start on your proposal early, post a draft to the
-[pysal discord](https://discord.gg/BxFTEPFFZn)
-and iterate based on the feedback you receive. This will not only improve
-the quality of your proposal, but also help you find a suitable mentor.
 
 # Project Ideas 
 
