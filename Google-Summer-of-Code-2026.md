@@ -80,7 +80,6 @@ The contributor will design and implement a well-documented, tested, and extensi
 
 ### Project Size
 
-- **175 hours** (core implementation), or  
 - **350 hours** (including dynamic analysis, visualization, and advanced diagnostics).
 
 ---
